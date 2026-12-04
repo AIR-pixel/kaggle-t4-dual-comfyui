@@ -1,1 +1,99 @@
-IiIiCkgzIE5lc3RlZFRlbnNvciBsYXRlbnQg5a2Y5Y+W6IqC54K577yIQ29tZnlVSSBjdXN0b21fbm9kZe+8iQoK6IOM5pmvCi0tLS0KTWluaU1heC1IMyDnmoQgc2FtcGxlciDovpPlh7rmmK8gTmVzdGVkVGVuc29y44CC5LiK5ri4IFNhdmVMYXRlbnQg5Lya6LCDIC5jb250aWd1b3VzKCnvvIwKTmVzdGVkVGVuc29yIOayoeaciei/meS4quaWueazle+8jOebtOaOpeeCuO+8mgoKICAgICdOZXN0ZWRUZW5zb3InIG9iamVjdCBoYXMgbm8gYXR0cmlidXRlICdjb250aWd1b3VzJwoK6K+V6L+H57uZIFNhdmVMYXRlbnQg5omT6KGl5LiB77yI57K+56Gu5a2X56ym5Liy5pu/5o2iIG91dHB1dFsibGF0ZW50X3RlbnNvciJd77yJ77yM5omT5Y2wIuW3suWKoOi9rOaNoiIK5L2G6L+Q6KGM5pe254Wn5qC354K44oCU4oCU5rqQ56CB6ZSa54K55Lya6ZqPIENvbWZ5VUkg54mI5pys5ryC56e777yM5Yir5L+h6YKj5p2h6Lev44CCCgrop6Pms5XvvJrov5nkuKTkuKroioLngrnnm7TmjqUgdG9yY2guc2F2ZSBzYW1wbGVyIOi+k+WHuueahOWOn+Wni+Wvueixoe+8jOS4jeWBmuS7u+S9lei9rOaNouOAggrliqDovb3ml7Ygd2VpZ2h0c19vbmx5PUZhbHNlIOaJjeiDvei/mOWOnyBOZXN0ZWRUZW5zb3LjgIIKCuWPpuS4gOS4quWdke+8muaWh+S7tuWQjeWQjue8gOWIq+aLvOS4pOasoeOAguS8oOi/m+adpeeahCBmaWxlbmFtZV9wcmVmaXgg6Iul5bey5bimIC5sYXRlbnTvvIwK5YaN5ou85LiA5qyh5Lya5YaZ5oiQIHh4eC5sYXRlbnQubGF0ZW5077yM6Zi25q616L6555WM5ou/IHh4eC5sYXRlbnQg5Y675om+5bCx5om+5LiN5Yiw44CCCgrnlKjms5UKLS0tLQrmlL7liLAgQ29tZnlVSS9jdXN0b21fbm9kZXMvIOS4i++8jOmHjeWQr+OAggrph4fmoLflm77ph4wgU2F2ZUxhdGVudCDmjaLmiJAgUUZTYXZlTGF0ZW5077yM6Kej56CB5Zu+6YeMIExvYWRMYXRlbnQg5o2i5oiQIFFGTG9hZExhdGVudOOAggoiIiIKCmltcG9ydCBvcwoKaW1wb3J0IHRvcmNoCmltcG9ydCBmb2xkZXJfcGF0aHMKCgpkZWYgX2RlbnNlKHYpOgogICAgaWYgaXNpbnN0YW5jZSh2LCB0b3JjaC5UZW5zb3IpIGFuZCBnZXRhdHRyKHYsICJpc19uZXN0ZWQiLCBGYWxzZSk6CiAgICAgICAgcmV0dXJuIHYudG9fcGFkZGVkX3RlbnNvcigwLjApCiAgICBpZiBpc2luc3RhbmNlKHYsIGRpY3QpOgogICAgICAgIHJldHVybiB7azogX2RlbnNlKHgpIGZvciBrLCB4IGluIHYuaXRlbXMoKX0KICAgIHJldHVybiB2CgoKZGVmIF9zaGFwZSh2KToKICAgIHRyeToKICAgICAgICByZXR1cm4gdHVwbGUodi5zaGFwZSkKICAgIGV4Y2VwdCBFeGNlcHRpb246CiAgICAgICAgcmV0dXJuICI/IgoKCmNsYXNzIFFGU2F2ZUxhdGVudDoKICAgIEBjbGFzc21ldGhvZAogICAgZGVmIElOUFVUX1RZUEVTKGNscyk6CiAgICAgICAgcmV0dXJuIHsicmVxdWlyZWQiOiB7InNhbXBsZXMiOiAoIkxBVEVOVCIsKSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAiZmlsZW5hbWVfcHJlZml4IjogKCJTVFJJTkciLCB7ImRlZmF1bHQiOiAicWYifSl9fQoKICAgIFJFVFVSTl9UWVBFUyA9ICgpCiAgICBGVU5DVElPTiA9ICJzYXZlIgogICAgT1VUUFVUX05PREUgPSBUcnVlCiAgICBDQVRFR09SWSA9ICJxZiIKCiAgICBkZWYgc2F2ZShzZWxmLCBzYW1wbGVzLCBmaWxlbmFtZV9wcmVmaXg9InFmIik6CiAgICAgICAgb3V0ID0gZm9sZGVyX3BhdGhzLmdldF9vdXRwdXRfZGlyZWN0b3J5KCkKICAgICAgICAjIOS8oOi/m+adpeeahOWJjee8gOWPr+iDveW3suW4piAubGF0ZW5077yM5Yik6YeN5YaN5ou8CiAgICAgICAgZm4gPSAoZmlsZW5hbWVfcHJlZml4IGlmIGZpbGVuYW1lX3ByZWZpeC5lbmRzd2l0aCgiLmxhdGVudCIpCiAgICAgICAgICAgICAgZWxzZSBmaWxlbmFtZV9wcmVmaXggKyAiLmxhdGVudCIpCiAgICAgICAgcGF0aCA9IG9zLnBhdGguam9pbihvdXQsIGZuKQogICAgICAgIHMgPSBzYW1wbGVzLmdldCgic2FtcGxlcyIpIGlmIGlzaW5zdGFuY2Uoc2FtcGxlcywgZGljdCkgZWxzZSBzYW1wbGVzCiAgICAgICAgcHJpbnQoIltxZl9sYXRlbnRdIHNhdmUgLT4gJXMiICUgcGF0aCwgZmx1c2g9VHJ1ZSkKICAgICAgICBwcmludCgiW3FmX2xhdGVudF0gc2F2ZSBrZXlzPSVzIHR5cGU9JXMgbmVzdGVkPSVzIHNoYXBlPSVzIiAlICgKICAgICAgICAgICAgbGlzdChzYW1wbGVzLmtleXMoKSkgaWYgaXNpbnN0YW5jZShzYW1wbGVzLCBkaWN0KSBlbHNlIHR5cGUoc2FtcGxlcykuX19uYW1lX18sCiAgICAgICAgICAgIHR5cGUocykuX19uYW1lX18sIGdldGF0dHIocywgImlzX25lc3RlZCIsIE5vbmUpLCBfc2hhcGUocykpLCBmbHVzaD1UcnVlKQogICAgICAgIHRyeToKICAgICAgICAgICAgdG9yY2guc2F2ZShzYW1wbGVzLCBwYXRoKQogICAgICAgIGV4Y2VwdCBFeGNlcHRpb24gYXMgZToKICAgICAgICAgICAgcHJpbnQoIltxZl9sYXRlbnRdIHJhdyBzYXZlIGZhaWxlZDogJXMgLT4gZmFsbGJhY2sgZGVuc2UiICUgZSwgZmx1c2g9VHJ1ZSkKICAgICAgICAgICAgdG9yY2guc2F2ZShfZGVuc2Uoc2FtcGxlcyksIHBhdGgpCiAgICAgICAgcmV0dXJuIHsidWkiOiB7InRleHQiOiBbcGF0aF19fQoKCmNsYXNzIFFGTG9hZExhdGVudDoKICAgIEBjbGFzc21ldGhvZAogICAgZGVmIElOUFVUX1RZUEVTKGNscyk6CiAgICAgICAgcmV0dXJuIHsicmVxdWlyZWQiOiB7ImxhdGVudCI6ICgiU1RSSU5HIiwgeyJkZWZhdWx0IjogIiJ9KX19CgogICAgUkVUVVJOX1RZUEVTID0gKCJMQVRFTlQiLCkKICAgIEZVTkNUSU9OID0gImxvYWQiCiAgICBDQVRFR09SWSA9ICJxZiIKCiAgICBkZWYgbG9hZChzZWxmLCBsYXRlbnQpOgogICAgICAgIHBhdGggPSBvcy5wYXRoLmpvaW4oZm9sZGVyX3BhdGhzLmdldF9pbnB1dF9kaXJlY3RvcnkoKSwgbGF0ZW50KQogICAgICAgIHByaW50KCJbcWZfbGF0ZW50XSBsb2FkIDwtICVzIiAlIHBhdGgsIGZsdXNoPVRydWUpCiAgICAgICAgb2JqID0gdG9yY2gubG9hZChwYXRoLCBtYXBfbG9jYXRpb249ImNwdSIsIHdlaWdodHNfb25seT1GYWxzZSkKICAgICAgICBzID0gb2JqLmdldCgic2FtcGxlcyIpIGlmIGlzaW5zdGFuY2Uob2JqLCBkaWN0KSBlbHNlIG9iagogICAgICAgIHByaW50KCJbcWZfbGF0ZW50XSBsb2FkIGtleXM9JXMgdHlwZT0lcyBuZXN0ZWQ9JXMgc2hhcGU9JXMiICUgKAogICAgICAgICAgICBsaXN0KG9iai5rZXlzKCkpIGlmIGlzaW5zdGFuY2Uob2JqLCBkaWN0KSBlbHNlIHR5cGUob2JqKS5fX25hbWVfXywKICAgICAgICAgICAgdHlwZShzKS5fX25hbWVfXywgZ2V0YXR0cihzLCAiaXNfbmVzdGVkIiwgTm9uZSksIF9zaGFwZShzKSksIGZsdXNoPVRydWUpCiAgICAgICAgcmV0dXJuIChvYmosKQoKCk5PREVfQ0xBU1NfTUFQUElOR1MgPSB7IlFGU2F2ZUxhdGVudCI6IFFGU2F2ZUxhdGVudCwgIlFGTG9hZExhdGVudCI6IFFGTG9hZExhdGVudH0KTk9ERV9ESVNQTEFZX05BTUVfTUFQUElOR1MgPSB7IlFGU2F2ZUxhdGVudCI6ICJRRiBTYXZlIExhdGVudCIsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICJRRkxvYWRMYXRlbnQiOiAiUUYgTG9hZCBMYXRlbnQifQo=
+"""
+H3 NestedTensor latent 存取节点（ComfyUI custom_node）
+
+背景
+----
+MiniMax-H3 的 sampler 输出是 NestedTensor。上游 SaveLatent 会调 .contiguous()，
+NestedTensor 没有这个方法，直接炸：
+
+    'NestedTensor' object has no attribute 'contiguous'
+
+试过给 SaveLatent 打补丁（精确字符串替换 output["latent_tensor"]），打印"已加转换"
+但运行时照样炸——源码锚点会随 ComfyUI 版本漂移，别信那条路。
+
+解法：这两个节点直接 torch.save sampler 输出的原始对象，不做任何转换。
+加载时 weights_only=False 才能还原 NestedTensor。
+
+另一个坑：文件名后缀别拼两次。传进来的 filename_prefix 若已带 .latent，
+再拼一次会写成 xxx.latent.latent，阶段边界拿 xxx.latent 去找就找不到。
+
+用法
+----
+放到 ComfyUI/custom_nodes/ 下，重启。
+采样图里 SaveLatent 换成 QFSaveLatent，解码图里 LoadLatent 换成 QFLoadLatent。
+"""
+
+import os
+
+import torch
+import folder_paths
+
+
+def _dense(v):
+    if isinstance(v, torch.Tensor) and getattr(v, "is_nested", False):
+        return v.to_padded_tensor(0.0)
+    if isinstance(v, dict):
+        return {k: _dense(x) for k, x in v.items()}
+    return v
+
+
+def _shape(v):
+    try:
+        return tuple(v.shape)
+    except Exception:
+        return "?"
+
+
+class QFSaveLatent:
+    @classmethod
+    def INPUT_TYPES(cls):
+        return {"required": {"samples": ("LATENT",),
+                             "filename_prefix": ("STRING", {"default": "qf"})}}
+
+    RETURN_TYPES = ()
+    FUNCTION = "save"
+    OUTPUT_NODE = True
+    CATEGORY = "qf"
+
+    def save(self, samples, filename_prefix="qf"):
+        out = folder_paths.get_output_directory()
+        # 传进来的前缀可能已带 .latent，判重再拼
+        fn = (filename_prefix if filename_prefix.endswith(".latent")
+              else filename_prefix + ".latent")
+        path = os.path.join(out, fn)
+        s = samples.get("samples") if isinstance(samples, dict) else samples
+        print("[qf_latent] save -> %s" % path, flush=True)
+        print("[qf_latent] save keys=%s type=%s nested=%s shape=%s" % (
+            list(samples.keys()) if isinstance(samples, dict) else type(samples).__name__,
+            type(s).__name__, getattr(s, "is_nested", None), _shape(s)), flush=True)
+        try:
+            torch.save(samples, path)
+        except Exception as e:
+            print("[qf_latent] raw save failed: %s -> fallback dense" % e, flush=True)
+            torch.save(_dense(samples), path)
+        return {"ui": {"text": [path]}}
+
+
+class QFLoadLatent:
+    @classmethod
+    def INPUT_TYPES(cls):
+        return {"required": {"latent": ("STRING", {"default": ""})}}
+
+    RETURN_TYPES = ("LATENT",)
+    FUNCTION = "load"
+    CATEGORY = "qf"
+
+    def load(self, latent):
+        path = os.path.join(folder_paths.get_input_directory(), latent)
+        print("[qf_latent] load <- %s" % path, flush=True)
+        obj = torch.load(path, map_location="cpu", weights_only=False)
+        s = obj.get("samples") if isinstance(obj, dict) else obj
+        print("[qf_latent] load keys=%s type=%s nested=%s shape=%s" % (
+            list(obj.keys()) if isinstance(obj, dict) else type(obj).__name__,
+            type(s).__name__, getattr(s, "is_nested", None), _shape(s)), flush=True)
+        return (obj,)
+
+
+NODE_CLASS_MAPPINGS = {"QFSaveLatent": QFSaveLatent, "QFLoadLatent": QFLoadLatent}
+NODE_DISPLAY_NAME_MAPPINGS = {"QFSaveLatent": "QF Save Latent",
+                              "QFLoadLatent": "QF Load Latent"}

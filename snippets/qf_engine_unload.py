@@ -1,1 +1,183 @@
-IiIiClF1YW50RnVuYyDlvJXmk47nuqfmmL7lrZjljbjovb3oioLngrnvvIhDb21meVVJIGN1c3RvbV9ub2Rl77yJCgrog4zmma8KLS0tLQpRdWFudEZ1bmMg5piv54us56uLIEMrKy9DVURBIOW8leaTju+8jOiHquW3seeuoeaYvuWtmO+8jOS4jei1sCBQeVRvcmNoIOeahCBhbGxvY2F0ZWQvbG9hZGVkCui0pumdouOAgkNvbWZ5VUkg5pel5b+X5pi+56S6ICIwLjAwIE1CIGxvYWRlZCIg5pe277yM54mp55CG5pi+5a2Y5YW25a6e6KKr5byV5pOO5ZCD5LqGIDEyR0Ir44CCCue7k+aenO+8mkNvbWZ5VUkg5Lul5Li65pi+5a2Y5YWo56m677yMVkFFIOino+eggeeUs+ivtyAxNjhNQiDnm7TmjqUgT09N44CCCgpDb21meVVJIOiHquW4pueahCAvZnJlZSDlkowgbW9kZWwuZGV0YWNoKHVucGF0Y2hfYWxsPUZhbHNlKSDpg73mkbjkuI3liLDnnJ/mraPmjIHmnInmmL7lrZjnmoQKaGFuZGxl4oCU4oCUUUZNb2RlbFBhdGNoZXIg5Y+q5ZyoIHVucGF0Y2hfYWxsPVRydWUg5pe25omN6LCD5byV5pOO5Y246L2944CCCgrov5nkuKroioLngrnlnKggQ29tZnlVSSDov5vnqIvlhoXnm7TmjqXmk43kvZzmj5Lku7bnmoQgX1BJUEVMSU5FX0NBQ0hF77yM5YGa5Lik5Lu25LqL77yaCiAgMS4g5rip5ZKM5Y246L2977yaZW5kX3Nlc3Npb24gKyB1bmxvYWRfdnJhbShVSU5UNjRfTUFYKe+8jOi/mCB3b3Jrc3BhY2UKICAyLiDlvbvlupXplIDmr4HvvJrmj5Lku7bmjojmnYPnmoQgX3JldGlyZV9oYW5kbGUoZm9yY2Vfc2h1dGRvd249VHJ1ZSnvvIzov54gaGFuZGxlIOS4gOi1t+W5suaOiQoK55So5rOVCi0tLS0K5pS+5YiwIENvbWZ5VUkvY3VzdG9tX25vZGVzLyDkuIvvvIzph43lkK/jgILmj5DkuqTkuIDkuKrlj6rlkKvov5nkuKroioLngrnnmoTmnoHlsI/lm77vvJoKCiAgICB7IjEiOiB7ImNsYXNzX3R5cGUiOiAiUUZFbmdpbmVVbmxvYWQiLCAiaW5wdXRzIjogeyJ0YWciOiAic3RhZ2UtYm91bmRhcnkifX19Cgrlrp7mtYvvvIgyw5dUNO+8jE1pbmlNYXgtSDPvvInvvJoKICAgIHJlc2lkZW50IDExMTQ1IE1CIC0+IDE0MSBNQiwgZnJlZWQgMTQ4NTcgTUIKICAgIGN1ZGEgZnJlZSA2NzAgTUIgLT4gMTQ3MTAgTUIKICAgIG52aWRpYS1zbWkgMTQyNDEgTUIgLT4gMjAxIE1C77yI6YeK5pS+IDE0MDQwIE1C77yJCgrms6jmhI/vvJrov5nkvp3otZYgQ29tZnlVSS1RdWFudEZ1bmMg5o+S5Lu25YaF6YOoIEFQSe+8iF9QSVBFTElORV9DQUNIRSAvIF9yZXRpcmVfaGFuZGxl77yJ77yMCuaPkuS7tuWNh+e6p+WQjuWPr+iDveWPmOOAguiKgueCuemHjOaJgOacieiuv+mXrumDveWBmuS6huexu+Wei+agoemqjO+8jOmBv+WFjeWMuemFjeWIsOmUmeivr+eahOaooeWdl+OAggoiIiIKCmltcG9ydCBzeXMKCgpkZWYgX3BsdWdpbigpOgogICAgIiIi5om+5Yiw55yf5q2j5oyB5pyJIFF1YW50RnVuYyDlvJXmk47nmoTmj5Lku7bmqKHlnZfjgIIKCiAgICDkuI3og73nlKggaGFzYXR0ciDmib7vvJrmnInmqKHlnZflrp7njrDkuoYgX19nZXRhdHRyX18g5Lya5Yqo5oCB6L+U5ZueIHRvcmNoIOeahAogICAgX09wTmFtZXNwYWNl77yM5ou/5Yiw55qE5YGHIF9QSVBFTElORV9DQUNIRSDmsqHmnIkgLml0ZW1zKCnvvIzoioLngrnnm7TmjqXmipvlvILluLjjgIIKICAgIOW/hemhu+WQjOaXtuagoemqjOOAjOe8k+WtmOaYr+ecnyBkaWN044CN5LiU44CMcWZtcCDnnJ/mnIkgUUZNb2RlbFBhdGNoZXLjgI3jgIIKICAgICIiIgogICAgZm9yIG0gaW4gbGlzdChzeXMubW9kdWxlcy52YWx1ZXMoKSk6CiAgICAgICAgdHJ5OgogICAgICAgICAgICBjYWNoZSA9IGdldGF0dHIobSwgIl9QSVBFTElORV9DQUNIRSIsIE5vbmUpCiAgICAgICAgICAgIGlmIG5vdCBpc2luc3RhbmNlKGNhY2hlLCBkaWN0KToKICAgICAgICAgICAgICAgIGNvbnRpbnVlCiAgICAgICAgICAgIHFmbXAgPSBnZXRhdHRyKG0sICJxZm1wIiwgTm9uZSkKICAgICAgICAgICAgaWYgcWZtcCBpcyBOb25lIG9yIG5vdCBoYXNhdHRyKHFmbXAsICJRRk1vZGVsUGF0Y2hlciIpOgogICAgICAgICAgICAgICAgY29udGludWUKICAgICAgICAgICAgcHJpbnQoIltxZl91bmxvYWRdIHBsdWdpbiBtb2R1bGUgPSAlcywgY2FjaGUgZW50cmllcyA9ICVkIgogICAgICAgICAgICAgICAgICAlIChnZXRhdHRyKG0sICJfX25hbWVfXyIsICI/IiksIGxlbihjYWNoZSkpLCBmbHVzaD1UcnVlKQogICAgICAgICAgICByZXR1cm4gbQogICAgICAgIGV4Y2VwdCBFeGNlcHRpb246CiAgICAgICAgICAgIGNvbnRpbnVlCiAgICBwcmludCgiW3FmX3VubG9hZF0gcGx1Z2luIG1vZHVsZSBOT1QgRk9VTkQiLCBmbHVzaD1UcnVlKQogICAgcmV0dXJuIE5vbmUKCgpkZWYgX21iKG4pOgogICAgcmV0dXJuIChpbnQobikgPj4gMjApIGlmIGlzaW5zdGFuY2UobiwgaW50KSBhbmQgbiA+PSAwIGVsc2UgLTEKCgpjbGFzcyBRRkVuZ2luZVVubG9hZDoKICAgIEBjbGFzc21ldGhvZAogICAgZGVmIElOUFVUX1RZUEVTKGNscyk6CiAgICAgICAgcmV0dXJuIHsicmVxdWlyZWQiOiB7InRhZyI6ICgiU1RSSU5HIiwgeyJkZWZhdWx0IjogInN0YWdlIn0pfX0KCiAgICBSRVRVUk5fVFlQRVMgPSAoKQogICAgRlVOQ1RJT04gPSAidW5sb2FkIgogICAgT1VUUFVUX05PREUgPSBUcnVlCiAgICBDQVRFR09SWSA9ICJxZiIKCiAgICBkZWYgdW5sb2FkKHNlbGYsIHRhZz0ic3RhZ2UiKToKICAgICAgICBpbXBvcnQgdG9yY2gKICAgICAgICBpbXBvcnQgY29tZnkubW9kZWxfbWFuYWdlbWVudCBhcyBtbQogICAgICAgIHU2NCA9ICgxIDw8IDY0KSAtIDEKICAgICAgICBsaW5lcyA9IFtdCiAgICAgICAgdHJ5OgogICAgICAgICAgICBmMCwgdG90YWwgPSB0b3JjaC5jdWRhLm1lbV9nZXRfaW5mbygpCiAgICAgICAgICAgIHByaW50KCJbcWZfdW5sb2FkXSBjdWRhIGZyZWUgJWQgTUIgLyB0b3RhbCAlZCBNQiwgdG9yY2ggYWxsb2MgJWQgTUIgLyByZXNlcnZlZCAlZCBNQiAoYmVmb3JlKSIKICAgICAgICAgICAgICAgICAgJSAoX21iKGYwKSwgX21iKHRvdGFsKSwgX21iKHRvcmNoLmN1ZGEubWVtb3J5X2FsbG9jYXRlZCgpKSwKICAgICAgICAgICAgICAgICAgICAgX21iKHRvcmNoLmN1ZGEubWVtb3J5X3Jlc2VydmVkKCkpKSwgZmx1c2g9VHJ1ZSkKICAgICAgICBleGNlcHQgRXhjZXB0aW9uIGFzIGU6CiAgICAgICAgICAgIGxpbmVzLmFwcGVuZCgiW3FmX3VubG9hZF0gY3VkYSBzdGF0IGZhaWxlZDogJXMiICUgZSkKCiAgICAgICAgcGx1ZyA9IF9wbHVnaW4oKQogICAgICAgIGNhY2hlID0gTm9uZQogICAgICAgIGlmIHBsdWcgaXMgbm90IE5vbmU6CiAgICAgICAgICAgIGMgPSBnZXRhdHRyKHBsdWcsICJfUElQRUxJTkVfQ0FDSEUiLCBOb25lKQogICAgICAgICAgICBjYWNoZSA9IGMgaWYgaXNpbnN0YW5jZShjLCBkaWN0KSBlbHNlIE5vbmUKICAgICAgICAgICAgaWYgY2FjaGUgaXMgTm9uZToKICAgICAgICAgICAgICAgIGxpbmVzLmFwcGVuZCgiW3FmX3VubG9hZF0gY2FjaGUgaXMgbm90IGEgZGljdDogJXMiICUgdHlwZShjKS5fX25hbWVfXykKICAgICAgICBlbHNlOgogICAgICAgICAgICBsaW5lcy5hcHBlbmQoIltxZl91bmxvYWRdIFF1YW50RnVuYyBwbHVnaW4gbW9kdWxlIG5vdCBmb3VuZCIpCgogICAgICAgICMg56ys5LiA5YiA77ya5rip5ZKM5Y246L2977yM5Y+q6L+YIHdvcmtzcGFjZSAvIOWPr+WNuOi9veadg+mHjQogICAgICAgIGVuZ2luZXMgPSBbXQogICAgICAgIGlmIGNhY2hlIGlzIG5vdCBOb25lOgogICAgICAgICAgICBlbmdpbmVzID0gWyhrLCBlKSBmb3IgaywgZSBpbiBsaXN0KGNhY2hlLml0ZW1zKCkpCiAgICAgICAgICAgICAgICAgICAgICAgaWYgZSBpcyBub3QgTm9uZSBhbmQgZ2V0YXR0cihlLCAieGZtIiwgTm9uZSkgaXMgbm90IE5vbmVdCiAgICAgICAgIyDlhZzlupXvvJrlt7LliqDovb3mqKHlnovph4zlj6/og73mjILnnYDkuI3lnKjnvJPlrZjph4znmoQgUUZMYXp5RW5naW5lCiAgICAgICAgdHJ5OgogICAgICAgICAgICBmb3IgbG0gaW4gbGlzdChnZXRhdHRyKG1tLCAiY3VycmVudF9sb2FkZWRfbW9kZWxzIiwgW10pKToKICAgICAgICAgICAgICAgIG1wID0gZ2V0YXR0cihsbSwgIm1vZGVsIiwgTm9uZSkKICAgICAgICAgICAgICAgIHFmID0gZ2V0YXR0cihnZXRhdHRyKG1wLCAibW9kZWwiLCBOb25lKSwgIl9xZiIsIE5vbmUpCiAgICAgICAgICAgICAgICByZWFsID0gZ2V0YXR0cihxZiwgIl9yZWFsIiwgTm9uZSkKICAgICAgICAgICAgICAgIGlmIHJlYWwgaXMgbm90IE5vbmUgYW5kIGdldGF0dHIocmVhbCwgInhmbSIsIE5vbmUpIGlzIG5vdCBOb25lOgogICAgICAgICAgICAgICAgICAgIGlmIGFsbChyZWFsIGlzIG5vdCBlIGZvciBfLCBlIGluIGVuZ2luZXMpOgogICAgICAgICAgICAgICAgICAgICAgICBlbmdpbmVzLmFwcGVuZCgoTm9uZSwgcmVhbCkpCiAgICAgICAgZXhjZXB0IEV4Y2VwdGlvbiBhcyBlOgogICAgICAgICAgICBsaW5lcy5hcHBlbmQoIltxZl91bmxvYWRdIGxvYWRlZC1tb2RlbHMgc2NhbiBmYWlsZWQ6ICVzIiAlIGUpCgogICAgICAgIGZvciBpLCAoa2V5LCBlbmcpIGluIGVudW1lcmF0ZShlbmdpbmVzKToKICAgICAgICAgICAgdHJ5OgogICAgICAgICAgICAgICAgYmVmb3JlID0gaW50KGVuZy5yZXNpZGVudF92cmFtX2J5dGVzKCkpCiAgICAgICAgICAgIGV4Y2VwdCBFeGNlcHRpb24gYXMgZToKICAgICAgICAgICAgICAgIGJlZm9yZSA9IC0xCiAgICAgICAgICAgICAgICBsaW5lcy5hcHBlbmQoIltxZl91bmxvYWRdIHJlc2lkZW50IHJlYWQgZmFpbGVkOiAlcyIgJSBlKQogICAgICAgICAgICB0cnk6CiAgICAgICAgICAgICAgICBlbmcuZW5kX3Nlc3Npb25faWZfb3BlbigpCiAgICAgICAgICAgIGV4Y2VwdCBFeGNlcHRpb24gYXMgZToKICAgICAgICAgICAgICAgIGxpbmVzLmFwcGVuZCgiW3FmX3VubG9hZF0gZW5kX3Nlc3Npb24gZmFpbGVkOiAlcyIgJSBlKQogICAgICAgICAgICB0cnk6CiAgICAgICAgICAgICAgICBmcmVlZCA9IGludChlbmcudW5sb2FkX3ZyYW0odTY0KSkKICAgICAgICAgICAgZXhjZXB0IEV4Y2VwdGlvbiBhcyBlOgogICAgICAgICAgICAgICAgZnJlZWQgPSAtMQogICAgICAgICAgICAgICAgbGluZXMuYXBwZW5kKCJbcWZfdW5sb2FkXSB1bmxvYWRfdnJhbSBmYWlsZWQ6ICVzIiAlIGUpCiAgICAgICAgICAgIHRyeToKICAgICAgICAgICAgICAgIGFmdGVyID0gaW50KGVuZy5yZXNpZGVudF92cmFtX2J5dGVzKCkpCiAgICAgICAgICAgIGV4Y2VwdCBFeGNlcHRpb246CiAgICAgICAgICAgICAgICBhZnRlciA9IC0xCiAgICAgICAgICAgIG1zZyA9ICgiW3FmX3VubG9hZF0gJXMgZW5naW5lIyVkIHJlc2lkZW50ICVkIE1CIC0+ICVkIE1CLCBmcmVlZCAlZCBNQiIKICAgICAgICAgICAgICAgICAgICUgKHRhZywgaSwgX21iKGJlZm9yZSksIF9tYihhZnRlciksIF9tYihmcmVlZCkpKQogICAgICAgICAgICBwcmludChtc2csIGZsdXNoPVRydWUpCiAgICAgICAgICAgIGxpbmVzLmFwcGVuZChtc2cpCiAgICAgICAgaWYgbm90IGVuZ2luZXM6CiAgICAgICAgICAgIHByaW50KCJbcWZfdW5sb2FkXSBubyBsaXZlIFF1YW50RnVuYyBlbmdpbmUgZm91bmQiLCBmbHVzaD1UcnVlKQogICAgICAgICAgICBsaW5lcy5hcHBlbmQoIltxZl91bmxvYWRdIG5vIGxpdmUgUXVhbnRGdW5jIGVuZ2luZSBmb3VuZCIpCgogICAgICAgICMg56ys5LqM5YiA77ya6LWw5o+S5Lu26Ieq5bex55qE5o6I5p2D6ZSA5q+B5YWl5Y+j77yM6L+eIGhhbmRsZSDkuIDotbflubLmjonjgIIKICAgICAgICAjIHVubG9hZF92cmFtIOWPqui/mOOAjOWPr+WNuOi9veOAjemDqOWIhu+8m+Wunua1iyAwTUIg6K+05piO5p2D6YeN6KKr57uR5L2P44CCCiAgICAgICAgIyBfcmV0aXJlX2hhbmRsZShmb3JjZV9zaHV0ZG93bj1UcnVlKSDkvJogcG9wIOe8k+WtmOW5tuiwgyBfZGVzdHJveV9mb3Jfc2h1dGRvd24oKQogICAgICAgICMg77yI5rKh5pyJ5YiZIGRlc3Ryb3koKe+8ie+8jOi/meaYr+aPkuS7tumAgOWHuuaXtueUqOeahOWQjOS4gOadoemTvui3r+OAggogICAgICAgIGlmIHBsdWcgaXMgbm90IE5vbmU6CiAgICAgICAgICAgIHJldGlyZSA9IGdldGF0dHIocGx1ZywgIl9yZXRpcmVfaGFuZGxlIiwgTm9uZSkKICAgICAgICAgICAgYzIgPSBnZXRhdHRyKHBsdWcsICJfUElQRUxJTkVfQ0FDSEUiLCBOb25lKQogICAgICAgICAgICBsaXZlID0gbGlzdChjMi5pdGVtcygpKSBpZiBpc2luc3RhbmNlKGMyLCBkaWN0KSBlbHNlIFtdCiAgICAgICAgICAgIGlmIGNhbGxhYmxlKHJldGlyZSk6CiAgICAgICAgICAgICAgICBmb3Iga2V5LCBlbmcgaW4gbGl2ZToKICAgICAgICAgICAgICAgICAgICB0cnk6CiAgICAgICAgICAgICAgICAgICAgICAgIG9rID0gcmV0aXJlKGtleSwgZW5nLCBOb25lLCByZWFzb249InN0YWdlIGJvdW5kYXJ5IiwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgZm9yY2Vfc2h1dGRvd249VHJ1ZSkKICAgICAgICAgICAgICAgICAgICAgICAgcHJpbnQoIltxZl91bmxvYWRdIHJldGlyZSAlcyAtPiAlcyIgJSAoc3RyKGtleSlbOjcwXSwgb2spLCBmbHVzaD1UcnVlKQogICAgICAgICAgICAgICAgICAgIGV4Y2VwdCBFeGNlcHRpb24gYXMgZToKICAgICAgICAgICAgICAgICAgICAgICAgcHJpbnQoIltxZl91bmxvYWRdIHJldGlyZSBmYWlsZWQ6ICVzIiAlIGUsIGZsdXNoPVRydWUpCiAgICAgICAgICAgIGVsc2U6CiAgICAgICAgICAgICAgICBmb3Iga2V5LCBlbmcgaW4gbGl2ZToKICAgICAgICAgICAgICAgICAgICB0cnk6CiAgICAgICAgICAgICAgICAgICAgICAgIGVuZy5kZXN0cm95KCkKICAgICAgICAgICAgICAgICAgICBleGNlcHQgRXhjZXB0aW9uIGFzIGU6CiAgICAgICAgICAgICAgICAgICAgICAgIHByaW50KCJbcWZfdW5sb2FkXSBkZXN0cm95IGZhaWxlZDogJXMiICUgZSwgZmx1c2g9VHJ1ZSkKICAgICAgICAgICAgICAgIHRyeToKICAgICAgICAgICAgICAgICAgICBwbHVnLl9QSVBFTElORV9DQUNIRS5jbGVhcigpCiAgICAgICAgICAgICAgICBleGNlcHQgRXhjZXB0aW9uOgogICAgICAgICAgICAgICAgICAgIHBhc3MKCiAgICAgICAgdHJ5OgogICAgICAgICAgICBmMSwgXyA9IHRvcmNoLmN1ZGEubWVtX2dldF9pbmZvKCkKICAgICAgICAgICAgcHJpbnQoIltxZl91bmxvYWRdIGN1ZGEgZnJlZSAlZCBNQiAtPiAlZCBNQiBhZnRlciByZXRpcmUsIHRvcmNoIGFsbG9jICVkIE1CIC8gcmVzZXJ2ZWQgJWQgTUIiCiAgICAgICAgICAgICAgICAgICUgKF9tYihmMCksIF9tYihmMSksIF9tYih0b3JjaC5jdWRhLm1lbW9yeV9hbGxvY2F0ZWQoKSksCiAgICAgICAgICAgICAgICAgICAgIF9tYih0b3JjaC5jdWRhLm1lbW9yeV9yZXNlcnZlZCgpKSksIGZsdXNoPVRydWUpCiAgICAgICAgZXhjZXB0IEV4Y2VwdGlvbiBhcyBlOgogICAgICAgICAgICBsaW5lcy5hcHBlbmQoIltxZl91bmxvYWRdIHBvc3QgY3VkYSBzdGF0IGZhaWxlZDogJXMiICUgZSkKICAgICAgICB0cnk6CiAgICAgICAgICAgIG1tLnNvZnRfZW1wdHlfY2FjaGUoKQogICAgICAgICAgICB0b3JjaC5jdWRhLmVtcHR5X2NhY2hlKCkKICAgICAgICBleGNlcHQgRXhjZXB0aW9uIGFzIGU6CiAgICAgICAgICAgIGxpbmVzLmFwcGVuZCgiW3FmX3VubG9hZF0gZW1wdHlfY2FjaGUgZmFpbGVkOiAlcyIgJSBlKQogICAgICAgIHJldHVybiB7InVpIjogeyJ0ZXh0IjogbGluZXN9fQoKCk5PREVfQ0xBU1NfTUFQUElOR1MgPSB7IlFGRW5naW5lVW5sb2FkIjogUUZFbmdpbmVVbmxvYWR9Ck5PREVfRElTUExBWV9OQU1FX01BUFBJTkdTID0geyJRRkVuZ2luZVVubG9hZCI6ICJRRiBFbmdpbmUgVW5sb2FkIn0K
+"""
+QuantFunc 引擎级显存卸载节点（ComfyUI custom_node）
+
+背景
+----
+QuantFunc 是独立 C++/CUDA 引擎，自己管显存，不走 PyTorch 的 allocated/loaded
+账面。ComfyUI 日志显示 "0.00 MB loaded" 时，物理显存其实被引擎吃了 12GB+。
+结果：ComfyUI 以为显存全空，VAE 解码申请 168MB 直接 OOM。
+
+ComfyUI 自带的 /free 和 model.detach(unpatch_all=False) 都摸不到真正持有显存的
+handle——QFModelPatcher 只在 unpatch_all=True 时才调引擎卸载。
+
+这个节点在 ComfyUI 进程内直接操作插件的 _PIPELINE_CACHE，做两件事：
+  1. 温和卸载：end_session + unload_vram(UINT64_MAX)，还 workspace
+  2. 彻底销毁：插件授权的 _retire_handle(force_shutdown=True)，连 handle 一起干掉
+
+用法
+----
+放到 ComfyUI/custom_nodes/ 下，重启。提交一个只含这个节点的极小图：
+
+    {"1": {"class_type": "QFEngineUnload", "inputs": {"tag": "stage-boundary"}}}
+
+实测（2×T4，MiniMax-H3）：
+    resident 11145 MB -> 141 MB, freed 14857 MB
+    cuda free 670 MB -> 14710 MB
+    nvidia-smi 14241 MB -> 201 MB（释放 14040 MB）
+
+注意：这依赖 ComfyUI-QuantFunc 插件内部 API（_PIPELINE_CACHE / _retire_handle），
+插件升级后可能变。节点里所有访问都做了类型校验，避免匹配到错误的模块。
+"""
+
+import sys
+
+
+def _plugin():
+    """找到真正持有 QuantFunc 引擎的插件模块。
+
+    不能用 hasattr 找：有模块实现了 __getattr__ 会动态返回 torch 的
+    _OpNamespace，拿到的假 _PIPELINE_CACHE 没有 .items()，节点直接抛异常。
+    必须同时校验「缓存是真 dict」且「qfmp 真有 QFModelPatcher」。
+    """
+    for m in list(sys.modules.values()):
+        try:
+            cache = getattr(m, "_PIPELINE_CACHE", None)
+            if not isinstance(cache, dict):
+                continue
+            qfmp = getattr(m, "qfmp", None)
+            if qfmp is None or not hasattr(qfmp, "QFModelPatcher"):
+                continue
+            print("[qf_unload] plugin module = %s, cache entries = %d"
+                  % (getattr(m, "__name__", "?"), len(cache)), flush=True)
+            return m
+        except Exception:
+            continue
+    print("[qf_unload] plugin module NOT FOUND", flush=True)
+    return None
+
+
+def _mb(n):
+    return (int(n) >> 20) if isinstance(n, int) and n >= 0 else -1
+
+
+class QFEngineUnload:
+    @classmethod
+    def INPUT_TYPES(cls):
+        return {"required": {"tag": ("STRING", {"default": "stage"})}}
+
+    RETURN_TYPES = ()
+    FUNCTION = "unload"
+    OUTPUT_NODE = True
+    CATEGORY = "qf"
+
+    def unload(self, tag="stage"):
+        import torch
+        import comfy.model_management as mm
+        u64 = (1 << 64) - 1
+        lines = []
+        try:
+            f0, total = torch.cuda.mem_get_info()
+            print("[qf_unload] cuda free %d MB / total %d MB, torch alloc %d MB / reserved %d MB (before)"
+                  % (_mb(f0), _mb(total), _mb(torch.cuda.memory_allocated()),
+                     _mb(torch.cuda.memory_reserved())), flush=True)
+        except Exception as e:
+            lines.append("[qf_unload] cuda stat failed: %s" % e)
+
+        plug = _plugin()
+        cache = None
+        if plug is not None:
+            c = getattr(plug, "_PIPELINE_CACHE", None)
+            cache = c if isinstance(c, dict) else None
+            if cache is None:
+                lines.append("[qf_unload] cache is not a dict: %s" % type(c).__name__)
+        else:
+            lines.append("[qf_unload] QuantFunc plugin module not found")
+
+        # 第一刀：温和卸载，只还 workspace / 可卸载权重
+        engines = []
+        if cache is not None:
+            engines = [(k, e) for k, e in list(cache.items())
+                       if e is not None and getattr(e, "xfm", None) is not None]
+        # 兜底：已加载模型里可能挂着不在缓存里的 QFLazyEngine
+        try:
+            for lm in list(getattr(mm, "current_loaded_models", [])):
+                mp = getattr(lm, "model", None)
+                qf = getattr(getattr(mp, "model", None), "_qf", None)
+                real = getattr(qf, "_real", None)
+                if real is not None and getattr(real, "xfm", None) is not None:
+                    if all(real is not e for _, e in engines):
+                        engines.append((None, real))
+        except Exception as e:
+            lines.append("[qf_unload] loaded-models scan failed: %s" % e)
+
+        for i, (key, eng) in enumerate(engines):
+            try:
+                before = int(eng.resident_vram_bytes())
+            except Exception as e:
+                before = -1
+                lines.append("[qf_unload] resident read failed: %s" % e)
+            try:
+                eng.end_session_if_open()
+            except Exception as e:
+                lines.append("[qf_unload] end_session failed: %s" % e)
+            try:
+                freed = int(eng.unload_vram(u64))
+            except Exception as e:
+                freed = -1
+                lines.append("[qf_unload] unload_vram failed: %s" % e)
+            try:
+                after = int(eng.resident_vram_bytes())
+            except Exception:
+                after = -1
+            msg = ("[qf_unload] %s engine#%d resident %d MB -> %d MB, freed %d MB"
+                   % (tag, i, _mb(before), _mb(after), _mb(freed)))
+            print(msg, flush=True)
+            lines.append(msg)
+        if not engines:
+            print("[qf_unload] no live QuantFunc engine found", flush=True)
+            lines.append("[qf_unload] no live QuantFunc engine found")
+
+        # 第二刀：走插件自己的授权销毁入口，连 handle 一起干掉。
+        # unload_vram 只还「可卸载」部分；实测 0MB 说明权重被绑住。
+        # _retire_handle(force_shutdown=True) 会 pop 缓存并调 _destroy_for_shutdown()
+        # （没有则 destroy()），这是插件退出时用的同一条链路。
+        if plug is not None:
+            retire = getattr(plug, "_retire_handle", None)
+            c2 = getattr(plug, "_PIPELINE_CACHE", None)
+            live = list(c2.items()) if isinstance(c2, dict) else []
+            if callable(retire):
+                for key, eng in live:
+                    try:
+                        ok = retire(key, eng, None, reason="stage boundary",
+                                    force_shutdown=True)
+                        print("[qf_unload] retire %s -> %s" % (str(key)[:70], ok), flush=True)
+                    except Exception as e:
+                        print("[qf_unload] retire failed: %s" % e, flush=True)
+            else:
+                for key, eng in live:
+                    try:
+                        eng.destroy()
+                    except Exception as e:
+                        print("[qf_unload] destroy failed: %s" % e, flush=True)
+                try:
+                    plug._PIPELINE_CACHE.clear()
+                except Exception:
+                    pass
+
+        try:
+            f1, _ = torch.cuda.mem_get_info()
+            print("[qf_unload] cuda free %d MB -> %d MB after retire, torch alloc %d MB / reserved %d MB"
+                  % (_mb(f0), _mb(f1), _mb(torch.cuda.memory_allocated()),
+                     _mb(torch.cuda.memory_reserved())), flush=True)
+        except Exception as e:
+            lines.append("[qf_unload] post cuda stat failed: %s" % e)
+        try:
+            mm.soft_empty_cache()
+            torch.cuda.empty_cache()
+        except Exception as e:
+            lines.append("[qf_unload] empty_cache failed: %s" % e)
+        return {"ui": {"text": lines}}
+
+
+NODE_CLASS_MAPPINGS = {"QFEngineUnload": QFEngineUnload}
+NODE_DISPLAY_NAME_MAPPINGS = {"QFEngineUnload": "QF Engine Unload"}

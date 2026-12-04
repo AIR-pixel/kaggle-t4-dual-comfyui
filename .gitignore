@@ -1,1 +1,7 @@
-YnJpZGdlLmpzb24KYnJpZGdlLmVudgpsb2NhbC5lbnYKKi5wZW0KKi5rZXkKX19weWNhY2hlX18vCioucHljCg==
+bridge.json
+bridge.env
+local.env
+*.pem
+*.key
+__pycache__/
+*.pyc

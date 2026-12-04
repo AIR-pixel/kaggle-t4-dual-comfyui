@@ -1,1 +1,138 @@
-IiIiCuWPjCBHUFUg5oyJ5Y2h54us56uL5ZCv5Yqo55qE6LCD5bqm6aqo5p6277yI5Y+v54us56uL6L+Q6KGM77yM5peg5Lia5Yqh5L6d6LWW77yJCgrmoLjlv4PmgJ3mg7MKLS0tLS0tLS0K5Lik5LiqIEdQVSDlkITot5HkuIDkuKogQ29tZnlVSSDov5vnqIvvvIzosIHnmoTmqKHlnovlhYjkuIvlrozosIHlhYjkuIrlspfvvIzlj6bkuIDlvKDljaHoh6rlt7HnrYnjgIIK5LiN6KaB5ZyoIG1haW4g6YeM5Liy6KGM5LiL5a6M5omA5pyJ5qih5Z6L5YaN57uf5LiA5ZCv5Yqo4oCU4oCU5Ya35ZCv5Yqo6LSm5Y2V6YeM5qih5Z6L5LiL6L295Y2gIDIwMCsg56eS77yMCuS4suihjOiuqeWFiOWwsee7queahOmCo+W8oOWNoeeZveetieWHoOWNgeenku+8jOiAjOS4lOS4gOW8oOWNoeWHuumXrumimOS8muaLluatu+WPpuS4gOW8oOOAggoK5LiJ5Liq5b+F6aG75ZCM5pe25pS55a+555qE54K577yI5ryP5LiA5Liq5bCx5LiNIHdvcmvvvInvvJoKCjEuIOiDveWKm+mbhuW/hemhu+WOn+WcsOS/ruaUue+8jOS4jeiDveaVtOS9k+abv+aNoiBzZXQg5a+56LGh44CCCiAgIHByb2R1Y2VyIOe6v+eoi+aLv+WIsOeahOaYr+WQjOS4gOS4qiBzZXQg55qE5byV55So77yM5pW05L2T5pu/5o2i5ZCO5a6D5rC46L+c55yL5LiN5Yiw5paw6IO95Yqb44CCCgoyLiDog73lipvpm4bkuLrnqbrml7YgcHJvZHVjZXIg5LiN6IO95Y676K+35rGC5pyN5Yqh56uv44CCCiAgIOepuueahCBjYXBzIOWPguaVsOW4uOiiq+W9k+aIkOOAjOS4jemZkOmihOiuvuOAje+8jOS8muaKiuayoeijheaooeWei+eahOS7u+WKoea0vui/h+adpeOAggoKMy4g5L+h5Y+36YeP5oyJ5Lu75Yqh57G75Z6L5YiG5byA6K6h5pWw77yM5LiU5LiL6L296Zi25q616LGB5YWNIGlkbGUg55yL6Zeo54uX44CCCiAgIOWQpuWImeesrOS4gOS4quWNoei/mOWcqOS4i+aooeWei+aXtiBwcm9kdWNlciDlsLHmjInjgIzplb/ml7bpl7TmsqHmtLvjgI3mlLblt6Xot5HkuobjgIIKCumihuWNleW/hemhu+aYr+WNlee6v+eoi++8muS4pOS4quWunuS+i+WQhOiHqiBHRVQgL2pvYnMg5Lya5oqi5ZCM5LiA5byg5Y2V44CCcHJvZHVjZXIg5ZSv5LiA6aKG5Y2V77yMCuaMieexu+Wei+aKleacrOWcsOmYn+WIl++8jGNvbnN1bWVyIOS7jumYn+WIl+WPluKAlOKAlOaKouWNleWcqOe7k+aehOS4iuS4jeWPr+iDveWPkeeUn+OAggoK6L+Q6KGM77yacHl0aG9uIGR1YWxfaW5zdGFuY2Vfc2NoZWR1bGVyLnB5ICAg77yI57qv5ryU56S677yM5LiN6L+e55yf5a6e5pyN5Yqh77yJCiIiIgoKaW1wb3J0IHF1ZXVlCmltcG9ydCByYW5kb20KaW1wb3J0IHRocmVhZGluZwppbXBvcnQgdGltZQoKIyDilIDilIAg5qih5ouf6YWN572uIOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgApDQVBTID0gc2V0KCkgICAgICAgICAgICAgICAgICAgICAgICMg5b2T5YmN5bey5bCx57uq55qE6IO95Yqb6ZuG77yI5Y6f5Zyw5pS577yB77yJCkNBUFNfTE9DSyA9IHRocmVhZGluZy5Mb2NrKCkKQk9PVF9ET05FID0gdGhyZWFkaW5nLkV2ZW50KCkKQUxMX0RPTkUgPSB0aHJlYWRpbmcuRXZlbnQoKQoKIyDmr4/kuKogR1BVIOS4gOS4qiBzbG9077yaKGtpbmQsIGdwdV9pbmRleCwgcG9ydCwg5qih5ouf5LiL6L2956eS5pWwKQpTTE9UUyA9IFsKICAgICgidmlkZW8iLCAiMCIsIDgxODgsIDQpLAogICAgKCJpbWFnZSIsICIxIiwgODE4OSwgMiksICAgICAgICMg5pWF5oSP5q+UIHZpZGVvIOW/q++8jOa8lOekuuOAjOWFiOWlveWFiOW8gOW3peOAjQpdCgpxdWV1ZXMgPSB7azogcXVldWUuUXVldWUobWF4c2l6ZT1zdW0oMSBmb3IgcyBpbiBTTE9UUyBpZiBzWzBdID09IGspKQogICAgICAgICAgZm9yIGsgaW4ge3NbMF0gZm9yIHMgaW4gU0xPVFN9fQpzZW1zID0ge2s6IHRocmVhZGluZy5TZW1hcGhvcmUoMCkgZm9yIGsgaW4gcXVldWVzfSAgICMgcmVhZHkg5LiA5LiqIHJlbGVhc2Ug5LiA5LiqClJFQURZID0gWzBdCkVYSVRFRCA9IFswXQpzdGF0ID0geyJwcm9kdWNlZCI6IDAsICJjb25zdW1lZCI6IDB9CgoKZGVmIGxvZyhtc2cpOgogICAgcHJpbnQoIlslNi4xZnNdICVzIiAlICh0aW1lLnRpbWUoKSAtIFQwLCBtc2cpLCBmbHVzaD1UcnVlKQoKCmRlZiByZWZyZXNoX2NhcHMoa2luZCwgcmVhZHkpOgogICAgIiIi5qih5ouf44CM5oyJ5bey5bCx57uq5a6e5L6L5pu05paw6IO95Yqb6ZuG44CN44CC55yf5a6e5Zy65pmv6L+Z6YeM5Lya5ouJ5pyN5Yqh56uv55qE6aKE6K6+5YiX6KGo44CCIiIiCiAgICB3aXRoIENBUFNfTE9DSzoKICAgICAgICBpZiByZWFkeToKICAgICAgICAgICAgQ0FQUy5hZGQoa2luZCkKICAgICAgICBlbHNlOgogICAgICAgICAgICBDQVBTLmRpc2NhcmQoa2luZCkKICAgICAgICBsb2coIuiDveWKm+mbhiDihpIgJXMiICUgc29ydGVkKENBUFMpKQoKCmRlZiBwcmVwYXJlKGtpbmQsIHNlY29uZHMpOgogICAgIiIi5qih5ouf5LiL6L29L+mTvuaOpeaooeWei+OAguWQjCBraW5kIOWPr+WKoCBwZXIta2luZCDplIHljrvph43vvIzkuI3lkIwga2luZCDlubbooYzkuIvjgIIiIiIKICAgIGxvZygiWyVzXSDlvIDlp4vkuIvovb3mqKHlnovvvIjpooTorqEgJWRz77yJIiAlIChraW5kLCBzZWNvbmRzKSkKICAgIHRpbWUuc2xlZXAoc2Vjb25kcykKICAgIGxvZygiWyVzXSDmqKHlnovlsLHnu6oiICUga2luZCkKCgpkZWYgc2xvdF93b3JrZXIoa2luZCwgZ3B1LCBwb3J0LCBzZWNvbmRzKToKICAgICIiIuavj+W8oOWNoeeLrOeri+i3keWujOaVtOa1geawtOe6v++8muWHhuWkhyDihpIg5ZCv5YqoIOKGkiDkuIrmiqXog73lipsg4oaSIOa2iOi0ueOAgiIiIgogICAgdHJ5OgogICAgICAgIHByZXBhcmUoa2luZCwgc2Vjb25kcykKICAgICAgICBsb2coIlslcy9HUFUlc10g5qih5Z6L5aW95LqG77yM5ZCv5YqoIENvbWZ5VUlAJWTvvIjkuI3nrYnlj6bkuIDlvKDljaHvvIkiICUgKGtpbmQsIGdwdSwgcG9ydCkpCiAgICAgICAgcmVmcmVzaF9jYXBzKGtpbmQsIFRydWUpCiAgICAgICAgd2l0aCBDQVBTX0xPQ0s6CiAgICAgICAgICAgIFJFQURZWzBdICs9IDEKICAgICAgICAgICAgaWYgUkVBRFlbMF0gPj0gbGVuKFNMT1RTKToKICAgICAgICAgICAgICAgIEJPT1RfRE9ORS5zZXQoKQogICAgICAgIHNlbXNba2luZF0ucmVsZWFzZSgpCiAgICAgICAgbG9nKCJbJXMvR1BVJXNdIOW3suS4iuWylyIgJSAoa2luZCwgZ3B1KSkKCiAgICAgICAgd2hpbGUgbm90IEFMTF9ET05FLmlzX3NldCgpOgogICAgICAgICAgICB0cnk6CiAgICAgICAgICAgICAgICB3b3JrID0gcXVldWVzW2tpbmRdLmdldCh0aW1lb3V0PTUpCiAgICAgICAgICAgIGV4Y2VwdCBxdWV1ZS5FbXB0eToKICAgICAgICAgICAgICAgIGNvbnRpbnVlCiAgICAgICAgICAgIGlmIHdvcmsgaXMgTm9uZToKICAgICAgICAgICAgICAgIGJyZWFrCiAgICAgICAgICAgIGxvZygiWyVzL0dQVSVzXSDlpITnkIbku7vliqEgJXMiICUgKGtpbmQsIGdwdSwgd29yaykpCiAgICAgICAgICAgIHRpbWUuc2xlZXAoMC41KQogICAgICAgICAgICBzdGF0WyJjb25zdW1lZCJdICs9IDEKICAgICAgICAgICAgc2Vtc1traW5kXS5yZWxlYXNlKCkgICAgICAjIOi3keWujOS6pOi/mOanveS9jQogICAgZmluYWxseToKICAgICAgICBFWElURURbMF0gKz0gMQogICAgICAgIGlmIEVYSVRFRFswXSA+PSBsZW4oU0xPVFMpOgogICAgICAgICAgICBBTExfRE9ORS5zZXQoKQoKCmRlZiBwcm9kdWNlcl9sb29wKCk6CiAgICAiIiLllK/kuIDpoobljZXogIXjgIJjYXBzIOWOn+WcsOivu+WPlu+8m+epuiBjYXBzIOS4jeivt+axgu+8m+aMiSBraW5kIOetieanveS9jeOAgiIiIgogICAgd2hpbGUgdGltZS50aW1lKCkgLSBUMCA8IDMwIGFuZCBub3QgQUxMX0RPTkUuaXNfc2V0KCk6CiAgICAgICAgd2l0aCBDQVBTX0xPQ0s6CiAgICAgICAgICAgIGNhcHNfc25hcHNob3QgPSBzZXQoQ0FQUykKICAgICAgICAjIOWFs+mUru+8muiDveWKm+mbhuS4uuepuuaXtue7neS4jeiDveivt+axguacjeWKoeerr++8iOepuiBjYXBzIOWPr+iDveiiq+W9k+aIkOS4jemZkOmihOiuvu+8iQogICAgICAgIGlmIG5vdCBjYXBzX3NuYXBzaG90OgogICAgICAgICAgICB0aW1lLnNsZWVwKDAuMykKICAgICAgICAgICAgY29udGludWUKICAgICAgICBraW5kID0gcmFuZG9tLmNob2ljZShzb3J0ZWQoY2Fwc19zbmFwc2hvdCkpCiAgICAgICAgaWYgbm90IHNlbXNba2luZF0uYWNxdWlyZSh0aW1lb3V0PTMpOgogICAgICAgICAgICBjb250aW51ZSAgICAgICAgICAgICAgICAgICMg6L+Z5LiqIGtpbmQg55qE5a6e5L6L6YO95b+Z77yM562J56m65L2NCiAgICAgICAgbG9nKCLpoobliLDku7vliqEg4oaSICVzIOmYn+WIl++8iOW9k+WJjeiDveWKmyAlc++8iSIgJSAoa2luZCwgc29ydGVkKGNhcHNfc25hcHNob3QpKSkKICAgICAgICBxdWV1ZXNba2luZF0ucHV0KCJqb2ItJWQiICUgc3RhdFsicHJvZHVjZWQiXSwgdGltZW91dD0zKQogICAgICAgIHN0YXRbInByb2R1Y2VkIl0gKz0gMQogICAgICAgIHRpbWUuc2xlZXAoMC40KQogICAgZm9yIHEgaW4gcXVldWVzLnZhbHVlcygpOgogICAgICAgIHRyeToKICAgICAgICAgICAgcS5wdXQoTm9uZSwgdGltZW91dD0xKQogICAgICAgIGV4Y2VwdCBxdWV1ZS5GdWxsOgogICAgICAgICAgICBwYXNzCgoKaWYgX19uYW1lX18gPT0gIl9fbWFpbl9fIjoKICAgIFQwID0gdGltZS50aW1lKCkKICAgIHRocmVhZHMgPSBbdGhyZWFkaW5nLlRocmVhZCh0YXJnZXQ9c2xvdF93b3JrZXIsIGRhZW1vbj1UcnVlLCBhcmdzPXMpCiAgICAgICAgICAgICAgIGZvciBzIGluIFNMT1RTXQogICAgcHJvZCA9IHRocmVhZGluZy5UaHJlYWQodGFyZ2V0PXByb2R1Y2VyX2xvb3AsIGRhZW1vbj1UcnVlKQogICAgcHJvZC5zdGFydCgpCiAgICBmb3IgdCBpbiB0aHJlYWRzOgogICAgICAgIHQuc3RhcnQoKQogICAgZm9yIHQgaW4gdGhyZWFkczoKICAgICAgICB0LmpvaW4oKQogICAgQUxMX0RPTkUuc2V0KCkKICAgIHByb2Quam9pbih0aW1lb3V0PTUpCiAgICBsb2coIue7k+adn++8mumihuWNlSAlZCAvIOWujOaIkCAlZCIgJSAoc3RhdFsicHJvZHVjZWQiXSwgc3RhdFsiY29uc3VtZWQiXSkpCg==
+"""
+双 GPU 按卡独立启动的调度骨架（可独立运行，无业务依赖）
+
+核心思想
+--------
+两个 GPU 各跑一个 ComfyUI 进程，谁的模型先下完谁先上岗，另一张卡自己等。
+不要在 main 里串行下完所有模型再统一启动——冷启动账单里模型下载占 200+ 秒，
+串行让先就绪的那张卡白等几十秒，而且一张卡出问题会拖死另一张。
+
+三个必须同时改对的点（漏一个就不 work）：
+
+1. 能力集必须原地修改，不能整体替换 set 对象。
+   producer 线程拿到的是同一个 set 的引用，整体替换后它永远看不到新能力。
+
+2. 能力集为空时 producer 不能去请求服务端。
+   空的 caps 参数常被当成「不限预设」，会把没装模型的任务派过来。
+
+3. 信号量按任务类型分开计数，且下载阶段豁免 idle 看门狗。
+   否则第一个卡还在下模型时 producer 就按「长时间没活」收工跑了。
+
+领单必须是单线程：两个实例各自 GET /jobs 会抢同一张单。producer 唯一领单，
+按类型投本地队列，consumer 从队列取——抢单在结构上不可能发生。
+
+运行：python dual_instance_scheduler.py   （纯演示，不连真实服务）
+"""
+
+import queue
+import random
+import threading
+import time
+
+# ── 模拟配置 ──────────────────────────────────────────────────
+CAPS = set()                       # 当前已就绪的能力集（原地改！）
+CAPS_LOCK = threading.Lock()
+BOOT_DONE = threading.Event()
+ALL_DONE = threading.Event()
+
+# 每个 GPU 一个 slot：(kind, gpu_index, port, 模拟下载秒数)
+SLOTS = [
+    ("video", "0", 8188, 4),
+    ("image", "1", 8189, 2),       # 故意比 video 快，演示「先好先开工」
+]
+
+queues = {k: queue.Queue(maxsize=sum(1 for s in SLOTS if s[0] == k))
+          for k in {s[0] for s in SLOTS}}
+sems = {k: threading.Semaphore(0) for k in queues}   # ready 一个 release 一个
+READY = [0]
+EXITED = [0]
+stat = {"produced": 0, "consumed": 0}
+
+
+def log(msg):
+    print("[%6.1fs] %s" % (time.time() - T0, msg), flush=True)
+
+
+def refresh_caps(kind, ready):
+    """模拟「按已就绪实例更新能力集」。真实场景这里会拉服务端的预设列表。"""
+    with CAPS_LOCK:
+        if ready:
+            CAPS.add(kind)
+        else:
+            CAPS.discard(kind)
+        log("能力集 → %s" % sorted(CAPS))
+
+
+def prepare(kind, seconds):
+    """模拟下载/链接模型。同 kind 可加 per-kind 锁去重，不同 kind 并行下。"""
+    log("[%s] 开始下载模型（预计 %ds）" % (kind, seconds))
+    time.sleep(seconds)
+    log("[%s] 模型就绪" % kind)
+
+
+def slot_worker(kind, gpu, port, seconds):
+    """每张卡独立跑完整流水线：准备 → 启动 → 上报能力 → 消费。"""
+    try:
+        prepare(kind, seconds)
+        log("[%s/GPU%s] 模型好了，启动 ComfyUI@%d（不等另一张卡）" % (kind, gpu, port))
+        refresh_caps(kind, True)
+        with CAPS_LOCK:
+            READY[0] += 1
+            if READY[0] >= len(SLOTS):
+                BOOT_DONE.set()
+        sems[kind].release()
+        log("[%s/GPU%s] 已上岗" % (kind, gpu))
+
+        while not ALL_DONE.is_set():
+            try:
+                work = queues[kind].get(timeout=5)
+            except queue.Empty:
+                continue
+            if work is None:
+                break
+            log("[%s/GPU%s] 处理任务 %s" % (kind, gpu, work))
+            time.sleep(0.5)
+            stat["consumed"] += 1
+            sems[kind].release()      # 跑完交还槽位
+    finally:
+        EXITED[0] += 1
+        if EXITED[0] >= len(SLOTS):
+            ALL_DONE.set()
+
+
+def producer_loop():
+    """唯一领单者。caps 原地读取；空 caps 不请求；按 kind 等槽位。"""
+    while time.time() - T0 < 30 and not ALL_DONE.is_set():
+        with CAPS_LOCK:
+            caps_snapshot = set(CAPS)
+        # 关键：能力集为空时绝不能请求服务端（空 caps 可能被当成不限预设）
+        if not caps_snapshot:
+            time.sleep(0.3)
+            continue
+        kind = random.choice(sorted(caps_snapshot))
+        if not sems[kind].acquire(timeout=3):
+            continue                  # 这个 kind 的实例都忙，等空位
+        log("领到任务 → %s 队列（当前能力 %s）" % (kind, sorted(caps_snapshot)))
+        queues[kind].put("job-%d" % stat["produced"], timeout=3)
+        stat["produced"] += 1
+        time.sleep(0.4)
+    for q in queues.values():
+        try:
+            q.put(None, timeout=1)
+        except queue.Full:
+            pass
+
+
+if __name__ == "__main__":
+    T0 = time.time()
+    threads = [threading.Thread(target=slot_worker, daemon=True, args=s)
+               for s in SLOTS]
+    prod = threading.Thread(target=producer_loop, daemon=True)
+    prod.start()
+    for t in threads:
+        t.start()
+    for t in threads:
+        t.join()
+    ALL_DONE.set()
+    prod.join(timeout=5)
+    log("结束：领单 %d / 完成 %d" % (stat["produced"], stat["consumed"]))

@@ -1,1 +1,211 @@
-IyDlnKggS2FnZ2xlIOWFjei0ueWPjCBUNCDkuIrot5HkuKTkuKogQ29tZnlVSSDlrp7kvosKCj4g5LiA5Lu95bel56iL5a6e6Le16K6w5b2V77ya5oCO5LmI5ZyoIDLDl1Q077yI5ZCEIDE2R0LvvInkuIrlkIzml7bot5EgS3JlYS0yIOaWh+eUn+WbvuWSjCBNaW5pTWF4LUgzIOWbvueUn+inhumike+8jOS7peWPiui/h+eoi+S4rei4qeepv+eahOS4ieS4quecn+WunumanOeijeOAguS4jeWNluivvuOAgeS4jeWQueWPguaVsO+8jOWPquiusOWunua1i+aVsOaNruWSjOWPr+WkjeeUqOeahOS7o+eggeOAggoKS2FnZ2xlIOWFjei0uee7meeahCBUNCB4MiDljZXlvKAgMTZHQuOAgeWQiOiuoSAzMEdCIOWGheWtmOOAgui/memFjee9rueci+edgOiDvei3kSAxMkIg57qn5qih5Z6L77yM5L2G55yf5LiK5omL5Lya5Y+R546w77yaKirotKbpnaLlpJ/nlKjvvIzniannkIbkuI3lpJ8qKuKAlOKAlFF1YW50RnVuYyDlvJXmk47oh6rlt7HnrqHmmL7lrZjvvIxDb21meVVJIOeci+S4jeinge+8m+aooeWei+WKoOi9veWujCBWQUUg5bCx5rKh5Zyw5pa55LqG44CC5pu06bq754Om55qE5piv77yM5Lik5Liq5a6e5L6L5ZCE5Y2g5LiA5byg5Y2h5LmL5ZCO77yM5pi+5a2Y6YeK5pS+44CB5Lu75Yqh6LCD5bqm44CB5qih5Z6L5bCx57uq6aG65bqP5YWo6YO96KaB6YeN5YGa44CCCgrov5nnr4forrDlvZXnmoTmmK/mgI7kuYjkuIDmraXmraXmi4bmjonov5nkupvpl67popjnmoTjgILmnIDnu4jnirbmgIHvvJoKCi0g5Lik5bygIFQ0IOWQhOi3keS4gOS4qiBDb21meVVJ77yMR1BVMCDlh7rop4bpopHjgIFHUFUxIOWHuuWbvu+8jCoq5LqS5LiN6Zi75aGeKioKLSDop4bpopHotbDjgIzlkIzljaHph4fmoLcg4oaSIOW8leaTjue6p+WNuOi9vSDihpIg5ZCM5Y2h6Kej56CB44CN77yMKio1LjDigJM1LjUg5YiG6ZKfL+adoSoq77yM5q+U5Y6f5p2l55qE6Leo5Y2h5pa55qGI77yINS44IOWIhumSn++8iei/mOW/q++8jOi/mOaKiiBHUFUxIOepuuS6huWHuuadpQotIOiwgeeahOaooeWei+WFiOS4i+WujOiwgeWFiOW8gOW3pe+8jOWGt+WQr+WKqOecgSAzMOKAkzYwIOenkgoKLS0tCgojIyDkuIDjgIHnoazku7bkuI7nuqbmnZ8KCnwg6LWE5rqQIHwg5a6e6ZmF5YC8IHwKfC0tLXwtLS18CnwgR1BVIHwgMsOXIE5WSURJQSBUZXNsYSBUNO+8jOWQhCAxNTM2MCBNaULvvIwqKnNtNzXvvIhUdXJpbmfvvIkqKiB8Cnwg5YaF5a2YIHwgMzAgR0IgfAp8IOW3peS9nOebmCB8IGAva2FnZ2xlL3dvcmtpbmdgIDIwR0LvvIxgL2thZ2dsZS9pbnB1dGAgMjBHQiB8Cnwg5qih5Z6L5L2T56evIHwgS3JlYTIgaW50NCA4LjgzR0LvvJtIMyBEaVQgaW50NCAxMi40R0LvvJtIMyDnvJbnoIHlmaggMTMuM0dC77ybSDMgVkFFIDUuOEdCIHwKCuS4pOS4quehrOe6puadn+WGs+WumuS6huWQjumdouaJgOacieiuvuiuoe+8mgoKMS4gKipzbTc1IOayoeaciSBGUDggdGVuc29yIGNvcmXjgIIqKiBGUDgg5p2D6YeN5Zyo6L+Z5byg5Y2h5LiK6KaB5Y+N6YeP5YyW5oiQIEZQMTYg5YaN566X77yM5Y+q55yB5pi+5a2Y5LiN55yB6YCf5bqm44CC5omA5Lul5Zu+5YOP5qGj5o2i5oiQIFF1YW50RnVuYyDnmoQgKipXNEE0IGludDQgcjEyOCoq77yM6LWw5Y6f55SfIGludDQg6K6h566X77yI5a6Y5pa5IDQwOTAg5a6e5rWLIGRlbm9pc2UgMy4xM8OX44CB56uv5Yiw56uvIDIuNsOX77yM55S76LSo5LiOIEZQOC9JTlQ4IENvbnZSb3Qg5oyB5bmz77yJ44CCCjIuICoq5Y2V5Y2hIDE2R0Ig6KOF5LiN5LiL44CMRGlUICsgVkFFICsg5r+A5rS744CN44CCKiog6KeG6aKRIERpVCDlvJXmk47ljaAgfjE0R0LvvIxWQUUg6KaBIDUuMkdC77yM5ZCM5Y2h5Y6f5a2Q5rWB56iL5b+FIE9PTeOAguimgeS5iOi3qOWNoe+8jOimgeS5iOaDs+WKnuazleWcqOaJp+ihjOS4remAlOaKiiBEaVQg55qE5pi+5a2Y5b275bqV6L+Y5Zue5p2l44CCCgotLS0KCiMjIOS6jOOAgeaetuaehAoKYGBgCiAgICAgICAgICAgICAgICAg4pSM4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSQCiAgICAgICAgICAgICAgICAg4pSCICDljZXnur/nqIsgcHJvZHVjZXLvvIjllK/kuIDpoobljZXogIXvvIkgICAgICDilIIKICAgICAgICAgICAgICAgICDilIIgIOaMieS7u+WKoeexu+Wei+WIhua1geWIsOS4pOS4quacrOWcsOmYn+WIlyAgICAgICAg4pSCCiAgICAgICAgICAgICAgICAg4pSCICDkv6Hlj7fph48gPSDnnJ/mraPlnKjot5HnmoTlrp7kvovmlbAgICAgICAgICAg4pSCCiAgICAgICAgICAgICAgICAg4pSU4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSs4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSs4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSYCiAgICAgICAgICAgICAgICAgICAgICAgICDilrwgICAgICAgICAgICAgIOKWvAogICAgICAgIOKUjOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUkCAg4pSM4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSQCiAgICAgICAg4pSCIEdQVTAgwrcgQ29tZnlVSTo4MTg4ICAgIOKUgiAg4pSCIEdQVTEgwrcgQ29tZnlVSTo4MTg5ICAgIOKUggogICAgICAgIOKUgiBNaW5pTWF4LUgzIHIydiAgICAgICAgIOKUgiAg4pSCIEtyZWEtMiB0MmkgICAgICAgICAgICAg4pSCCiAgICAgICAg4pSCIENVREFfVklTSUJMRV9ERVZJQ0VTPTAg4pSCICDilIIgQ1VEQV9WSVNJQkxFX0RFVklDRVM9MSDilIIKICAgICAgICDilIIg6YeH5qC34oaS5Y245byV5pOO4oaS5ZCM5Y2h6Kej56CBICAgICDilIIgIOKUgiDph4fmoLfihpLop6PnoIEgICAgICAgICAgICAgIOKUggogICAgICAgIOKUlOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUmCAg4pSU4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSYCmBgYAoKIyMjIOS4uuS7gOS5iOmihuWNleW/hemhu+WNlee6v+eoiwoK5Lik5Liq5a6e5L6L5ZCE6Ieq5Y676L2u6K+i5Lu75Yqh5o6l5Y+j77yM57uT5p6c5pivKirkuKTkuKogd29ya2VyIOaKouWQjOS4gOW8oOWNlSoq4oCU4oCU5Y+q6KaB5pyN5Yqh56uv55qE6L+H5ruk5pyJ57yd77yM5ZCM5LiA5Y2V5bCx5rS+5Lik5qyh44CC5pS55oiQIHByb2R1Y2VyIOWNlee6v+eoi+mihuWNleOAgeaMieexu+Wei+aKleacrOWcsOmYn+WIl++8jOaKouWNleWcqOe7k+aehOS4iuS4jeWPr+iDveWPkeeUn+OAggoK5L+h5Y+36YeP5qe95L2N562J5LqO5a6e5L6L5pWw77yaY29uc3VtZXIg6LeR5a6M5omN5Lqk6L+Y77yMcHJvZHVjZXIg5ou/5Yiw5qe95L2N5omN5Y676aKG5LiL5LiA5Y2V44CC6L+Z5qC35pyN5Yqh56uv55qE44CM5aSE55CG5Lit44CN5pWw6YeP5rC46L+c562J5LqO55yf5q2j5Zyo6LeR55qE5a6e5L6L5pWw77yM5LiN5Lya5Ye6546w44CM5pi+56S655Sf5oiQ5Lit5L2G5LiA55u05LiN5Yqo44CN44CCCgotLS0KCiMjIOS4ieOAgemanOeijeS4gO+8mlF1YW50RnVuYyDlvJXmk47nmoTmmL7lrZjpmpDouqvmnK8KCiMjIyDnjrDosaEKClF1YW50RnVuYyDmmK/ni6znq4sgQysrL0NVREEg5byV5pOO77yM6Ieq5bex5YiG6YWN5pi+5a2Y77yMKirkuI3ov5sgUHlUb3JjaCDnmoQgYGFsbG9jYXRlZGAvYGxvYWRlZGAg6LSm6Z2iKirjgIJDb21meVVJIOaXpeW/l+mVv+i/meagt++8mgoKYGBgCmxvYWRlZCBjb21wbGV0ZWx5OyAxMzUyNS45NCBNQiB1c2FibGUsIDAuMDAgTUIgbG9hZGVkLCBmdWxsIGxvYWQ6IEZhbHNlCmBgYAoK6LSm6Z2i5YaZIDAgTULvvIzniannkIbmmL7lrZjlhbblrp7lt7Lnu4/ooqvlvJXmk47lkIPkuoYgMTEuODhHQiDmnYPph40gKyDnuqYgMi40R0Ig6YeH5qC35pyfIHdvcmtzcGFjZeOAguWQjuaenOaYryBDb21meVVJIOS7peS4uuaYvuWtmOWFqOepuu+8jFZBRSDop6PnoIHnlLPor7cgMTY4TUIg55u05o6l5pKe5aKZ77yaCgpgYGAKQ3VycmVudGx5IGFsbG9jYXRlZCAyNjYgTWlCIC8gUmVxdWVzdGVkIDE2OCBNaUIgLyBGcmVlIChhY2NvcmRpbmcgdG8gQ1VEQSkgMjIuODEgTWlCIC8gRGV2aWNlIGxpbWl0IDE0LjU2IEdpQgpgYGAKCiMjIyDotbDov4fnmoTlvK/ot6/vvIjpg73mmK/lrp7mtYvvvIkKCnwg5bCd6K+VIHwg57uT5p6cIHwKfC0tLXwtLS18CnwgQ29tZnlVSSBgL2ZyZWUge3VubG9hZF9tb2RlbHM6dHJ1ZX1gIHwg6L+U5ZueIDIwMO+8jOaYvuWtmCAqKjE0MjQxIOKGkiAxNDI0MSBNQu+8jOmHiuaUviAwKiogfAp8IOaNoiAxLjA0R0IgbGlnaHRWQUUg5Y6f5a2Q5rWB56iLIHwg6YeH5qC3IDE2LjYgcy9pdCDlj7LkuIrmnIDlv6vvvIzop6PnoIHnhafmoLcgT09NIHwKfCDlj6rosIMgYHVubG9hZF92cmFtKClgIHwg5Y+q6L+Y44CM5Y+v5Y246L2944CN6YOo5YiG77yM5p2D6YeN6KKrIGhhbmRsZSDnu5HnnYDvvIzku43ph4rmlL4gMCB8CgrmoLnlm6Dmn6XliLAgQ29tZnlVSSDmupDnoIHph4zvvJrmiafooYzmnJ8gY2xvbmUg55qE5Y246L296LWwIGBtb2RlbC5kZXRhY2godW5wYXRjaF9hbGw9RmFsc2UpYO+8jOiAjCBgUUZNb2RlbFBhdGNoZXJgIOWPquWcqCBgdW5wYXRjaF9hbGw9VHJ1ZWAg5pe25omN6LCD5byV5pOO5Y246L294oCU4oCUYC9mcmVlYCDmoLnmnKzmkbjkuI3liLDnnJ/mjIHmnInmmL7lrZjnmoQgaGFuZGxl44CCCgo+IOmhuuW4puiusOS4gOWPpe+8muW9k+aXtuacieS6uuaNruatpOS4i+e7k+iuuuOAjOWQjOWNoeW9u+W6leS4jeihjOOAjeOAgui/meS4quWIpOaWreaYr+mUmeeahOKAlOKAlOWug+WPquivgeS8quS6huS4pOadoeWFt+S9k+WIhuaUr++8iOmdoCBgL2ZyZWVgIOWNuOi9veOAgeS4jeWNuOi9veaNouWwjyBWQUXvvInvvIznnJ/mraPor6XpqoznmoTlvJXmk47nuqfljbjovb3lvZPml7bmoLnmnKzmsqHor5XjgILliKvlnKjor4Hmja7kuI3otrPml7bnu5nmlbTmnaHot6/liKTmrbvliJHjgIIKCiMjIyDop6Pms5UKCuWcqCBDb21meVVJIOi/m+eoi+WGheazqOWFpeS4gOS4quaegeWwj+eahOiKgueCue+8jOebtOaOpeaTjeS9nOaPkuS7tueahCBgX1BJUEVMSU5FX0NBQ0hFYO+8mgoKYGBgcHl0aG9uCmVuZy5lbmRfc2Vzc2lvbl9pZl9vcGVuKCkKZW5nLnVubG9hZF92cmFtKFVJTlQ2NF9NQVgpICAgICAgICAgICAgICAjIOesrOS4gOWIgO+8mui/mCB3b3Jrc3BhY2UKX3JldGlyZV9oYW5kbGUoa2V5LCBlbmcsIGZvcmNlX3NodXRkb3duPVRydWUpICAjIOesrOS6jOWIgO+8mui/niBoYW5kbGUg5LiA6LW36ZSA5q+BCmBgYAoK5a6M5pW05Y+v5aSN55So5Luj56CB6KeBIFtgc25pcHBldHMvcWZfZW5naW5lX3VubG9hZC5weWBdKHNuaXBwZXRzL3FmX2VuZ2luZV91bmxvYWQucHkp44CCCgrpmLbmrrXovrnnlYzpobrluo/vvJoqKumHh+agtyDihpIg5byV5pOO5Y246L29IOKGkiBgL2ZyZWVgIOKGkiBudmlkaWEtc21pIOmqjOaUtu+8iDw4MDAwTUIg55u05o6l5aSx6LSl77yJ4oaSIOWQjOWNoSBWQUUg6Kej56CBKirjgIIKCuWunua1i++8mgoKYGBgCnJlc2lkZW50IDExMTQ1IE1CIC0+IDE0MSBNQiwgZnJlZWQgMTQ4NTcgTUIKY3VkYSBmcmVlIDY3MCBNQiAtPiAxNDcxMCBNQgpudmlkaWEtc21pIDE0MjQxIE1CIC0+IDIwMSBNQu+8iOmHiuaUviAxNDA0MCBNQu+8iQpgYGAKCui/nue7reS4pOWNleerr+WIsOerr+WHuueJh++8iDMzMHMgLyAzMDBz77yJ44CC56ys5LqM5Y2V5oiQ5Yqf6K+05piO5byV5pOO6ZSA5q+B5ZCO6IO95Ya36YeN5bu677yMKirkuIDljZXlpLHotKXmsaHmn5PkuIvkuIDljZUqKueahOiAgemXrumimOS5n+S4gOi1t+ino+WGs++8iOatpOWJjeW8leaTjuWNoOedgCAxMS44OEdCIOS4jeaUvu+8jOS4i+S4gOWNlSA0IOenkuWwsSBgVlJBTSBncm93IGZhaWxlZGDvvInjgIIKCui/meS4gOatpeaYr+aVtOS4quaWueahiOeahOWRvemXqO+8muWug+aKiuWQjOWNoeS7jiBPT00g5q276Lev5Y+Y5oiQIDUuMOKAkzUuNSDliIbpkp8v5p2h77yM5q+U6Leo5Y2h6L+Y5b+r77yM5LiU5LiN5YaN5Y2g552AIEdQVTHjgIIKCiMjIyDkuKTkuKrlrp7njrDnu4boioLvvIzouKnov4flnZEKCjEuICoq5om+5o+S5Lu25qih5Z2X5LiN6IO955SoIGBoYXNhdHRyYOOAgioqIOacieaooeWdl+WunueOsOS6hiBgX19nZXRhdHRyX19gIOS8muWKqOaAgei/lOWbniB0b3JjaCBgX09wTmFtZXNwYWNlYO+8jOaLv+WIsOeahOWBhyBgX1BJUEVMSU5FX0NBQ0hFYCDmsqHmnIkgYC5pdGVtcygpYO+8jOiKgueCueebtOaOpeaKm+W8guW4uOOAguW/hemhu+WQjOaXtuagoemqjOOAjOe8k+WtmOaYr+ecnyBkaWN044CN5LiU44CMcWZtcCDnnJ/mnIkgUUZNb2RlbFBhdGNoZXLjgI3jgIIKMi4gKiror4rmlq3ml6Xlv5flv4Xpobvlrp7ml7bovazlj5HliLDkuLvml6Xlv5fjgIIqKiDoioLngrnph4znmoQgcmVzaWRlbnQvZnJlZWQg5pWw5LiN6L2s5Ye65p2l77yM5aSx6LSl5pe25Y+q6IO955yL5Yiw44CM6YeK5pS+IDAgTULjgI3vvIznrYnkuo7nm7LmtYvjgIIKCi0tLQoKIyMg5Zub44CB6Zqc56KN5LqM77ya5oyJ5Y2h54us56uL5ZCv5Yqo55qE5rWB5rC057q/CgrlhrflkK/liqjotKbljZXph4zvvIzkuKTlpZfmqKHlnovkuIvovb3ljaAgMjAwKyDnp5LjgILljp/lrp7njrDmmK/jgIzkuKTlpZfpg73kuIvlrowg4oaSIOS4gOi1t+WQr+WKqOOAje+8jOWFiOWwsee7queahOWNoeeZveetieWHoOWNgeenku+8jOiAjOS4lOS4gOW8oOWNoeS4i+i9veWksei0peS8muaLluatu+WPpuS4gOW8oOOAggoK5pS55oiQKirliIblt6XlnKjkuIvovb3liY3lrprmrbvjgIHmr4/kuKogc2xvdCDni6znq4vot5HlrozmlbTmtYHmsLTnur8qKu+8mgoKYGBgCnByZXBhcmUoa2luZCkg4oaSIHN0YXJ0X2NvbWZ5KHBvcnQsIGdwdSwgb3V0ZGlyKSDihpIg572uIFJFQURZIOKGkiByZWZyZXNoX2NhcHMoKQogIOKGkiByZWxlYXNlIOacrCBraW5kIOS/oeWPt+mHjyDihpIgY29uc3VtZXJfbG9vcApgYGAKCuWPr+eLrOeri+i/kOihjOeahOmqqOaetuingSBbYHNuaXBwZXRzL2R1YWxfaW5zdGFuY2Vfc2NoZWR1bGVyLnB5YF0oc25pcHBldHMvZHVhbF9pbnN0YW5jZV9zY2hlZHVsZXIucHkp44CCCgrkuInkuKrlv4XpobvlkIzml7bmlLnlr7nnmoTngrnvvJoKCjEuICoq6IO95Yqb6ZuG5Y6f5Zyw5L+u5pS577yM5LiN6IO95pW05L2T5pu/5o2iIHNldCDlr7nosaHjgIIqKiBwcm9kdWNlciDnur/nqIvmi7/nmoTmmK/lkIzkuIDkuKogc2V0IOeahOW8leeUqO+8jOaVtOS9k+abv+aNouWQjuWug+awuOi/nOeci+S4jeWIsOaWsOiDveWKm+OAgui/meaYr+acgOmakOiUveeahOS4gOS4quWdkeOAggoyLiAqKuiDveWKm+mbhuS4uuepuuaXtiBwcm9kdWNlciDkuI3og73or7fmsYLmnI3liqHnq6/jgIIqKiDnqbrnmoQgYGNhcHNgIOWPguaVsOW4uOiiq+W9k+aIkOOAjOS4jemZkOmihOiuvuOAje+8jOS8muaKiuayoeijheaooeWei+eahOS7u+WKoea0vui/h+adpeOAggozLiAqKuS/oeWPt+mHj+aMieS7u+WKoeexu+Wei+WIhuW8gO+8jOS4i+i9vemYtuauteixgeWFjSBpZGxlIOeci+mXqOeLl+OAgioqIOWQpuWImeesrOS4gOS4quWNoei/mOWcqOS4i+aooeWei+aXtiBwcm9kdWNlciDlsLHmjInjgIzplb/ml7bpl7TmsqHmtLvjgI3mlLblt6Xot5HkuobjgIIKCui/m+eoi+malOemu+eUqCBgQ1VEQV9WSVNJQkxFX0RFVklDRVNgIOiAjOS4jeaYryBgLS1jdWRhLWRldmljZWDvvJrlkI7ogIXmiorov5vnqIvpmZDlrprljZXljaHvvIxgdG9yY2guY3VkYS5kZXZpY2VfY291bnQoKWAg5Y+q5YmpIDHjgILkuKTkuKrlrp7kvovlkIToh6rnu5HlrprkuIDlvKDljaHjgIHni6znq4vnq6/lj6PjgIHni6znq4vovpPlh7rnm67lvZXjgIIKCuWunua1i++8iOiEmuacrOWQr+WKqOWQjuiuoeaXtu+8ie+8mgoKYGBgClsyMjcuM3NdIFtpbWFnZV0g5qih5Z6L5bCx57uqIOKGkiBHUFUxIOWQr+WKqO+8iOS4jeetieWPpuS4gOW8oOWNoe+8iQpbMjYwLjlzXSBbdmlkZW9dIOaooeWei+Wwsee7qiDihpIgR1BVMCDlkK/liqgKWzMyMy40c10g6IO95Yqb6ZuGIDEwIOS4qumihOiuviDihpIgW3ZpZGVvL0dQVTBdIOS4iuWylwpbMzIzLjlzXSDog73lipvpm4YgMTEg5Liq6aKE6K6+77yIK2tyZWEy77yJ4oaSIFtpbWFnZS9HUFUxXSDkuIrlspcKWzMyNi44c10g6aKG5Yiw5Zu+5Y2VIOKGkiBpbWFnZSDpmJ/liJcKWzMyNy4zc10g6aKG5Yiw6KeG6aKR5Y2VIOKGkiB2aWRlbyDpmJ/liJcKYGBgCgotLS0KCiMjIOS6lOOAgemanOeijeS4ie+8mktyZWEtMiBpbnQ0IOeahOS4pOS4qiBQRElWIOWdkQoK5Zu+5YOP5qGj5o2iIFF1YW50RnVuYyBXNEE0IGludDQg5ZCO6L+e54K45Lik5qyh77yM6ZSZ6K+v56CB6YO95pivIGBRRjpLUl9SU19QRElWYO+8jOS9huagueWboOWujOWFqOS4jeWQjOOAggoKKirnrKzkuIDlsYLigJTigJTph4fmoLflmajjgIIqKiDmsr/nlKjogIEgRlA4IOaooeadv+eahCBgZXVsZXIgKyBiZXRhYO+8jOiAjCBRdWFudEZ1bmMg5a6Y5pa5IEtyZWEyIOekuuS+i+WGmeatuyBgcmVzX211bHRpc3RlcCAvIHNpbXBsZSAvIENGRyAxIC8gOCDmraVg44CC5pS55a6M6YeH5qC35Zmo77yM6ZSZ6K+v5L6d5pen44CCCgoqKuesrOS6jOWxguKAlOKAlOWIhui+qOeOh+OAgioqIOaWsOaXpeW/l+WghuagiOiQveWcqCBgX3NhbXBsaW5nX2dlb21ldHJ5YO+8jOaMh+WQkSBDKysg5byV5pOO55qE5Yeg5L2V5qOA5p+l44CC5Zu+5Y2VIDc1MsOXMTMzNu+8jGxhdGVudCDkuIvph4fmoLcgOCDlgI3mmK8gKio5NMOXMTY3KirigJTigJQxNjcg5piv5aWH5pWw44CCS3JlYTIg55qEIERpVCBwYXRjaGlmeSDopoHmsYIgbGF0ZW50IOWuvemrmOmDveaYr+WBtuaVsO+8iEdvIOWunueOsCBgZ29sZW0va3JlYTJgIOaWh+aho+WOn+ivne+8mmxhdGVudCBvZiAxNsOXaMOXdywgaCBhbmQgdyBldmVu77yb5a6Y5pa5IGBpbmZlcmVuY2UucHlgIOS5n+WGmSBwYWRkZWQgdXAgdG8gYSBtdWx0aXBsZSBvZiAxNu+8ieOAggoK5omA5Lul5YOP57Sg5a696auY5b+F6aG75pivICoqMTYg55qE5YCN5pWwKirvvIzlj6rlr7npvZAgOCDkvJrkuqflh7rlpYfmlbAgbGF0ZW5077yaCgpgYGBweXRob24KIyDplJnvvJo3NTLDlzEzMzYg4oaSIGxhdGVudCA5NMOXMTY377yI5aWH5pWw77yJ4oaSIFFGOktSX1JTX1BESVYKIyDlr7nvvJo3NTLDlzEzMjgg4oaSIGxhdGVudCA5NMOXMTY277yI5YWo5YG25pWw77yJ77yM6Z2i56ev5LuNIDAuOTk5TVAKc3RlcCA9IDE2CncgPSBtYXgoMjU2LCByb3VuZChzcXJ0KHB4ICogcikgLyBzdGVwKSAqIHN0ZXApCmggPSBtYXgoMjU2LCByb3VuZChzcXJ0KHB4IC8gcikgLyBzdGVwKSAqIHN0ZXApCmBgYAoK5Y+m5aSWIFFGIGludDQg5p2D6YeN5LiN6IO96KKr5pmu6YCaIGBMb3JhTG9hZGVyTW9kZWxPbmx5YCBwYXRjaO+8jOW/hemhu+i1sCBgUXVhbnRGdW5jTmF0aXZlTG9SQWAg55qEIGluLXBsYWNlIGhvdC1zd2Fw77yb5LiN5YW85a6555qEIExvUkHvvIhrb2h5YS9MeUNPUklTL0RvUkHvvInor7sgc2FmZXRlbnNvcnMg5aS05o6i5rWL5ZCO55u05o6l5pGY5o6J77yM5Yir6K6p5a6D5ouW5Z6u5pW05Y2V44CCCgotLS0KCiMjIOWFreOAgeWFtuWug+Wunua1i+e7k+iuugoKLSAqKkgzIOeahCBOZXN0ZWRUZW5zb3IqKu+8muS4iua4uCBgU2F2ZUxhdGVudGAg6LCDIGAuY29udGlndW91cygpYCDkvJrngrjjgILnu5kgU2F2ZUxhdGVudCDmiZPlrZfnrKbkuLLooaXkuIHkuI3lj6/pnaDvvIjmupDnoIHplJrngrnkvJrmvILnp7vvvInvvIzmlLnmiJDoh6rlrprkuYnoioLngrnnm7TmjqUgYHRvcmNoLnNhdmVgIOWOn+WniyBzYW1wbGVyIOi+k+WHuuOAguingSBbYHNuaXBwZXRzL3FmX2xhdGVudF9pby5weWBdKHNuaXBwZXRzL3FmX2xhdGVudF9pby5weSnjgILmlofku7blkI3lkI7nvIDopoHljrvph43vvIzlkKbliJnlhpnmiJAgYC5sYXRlbnQubGF0ZW50YOOAggotICoqYC0tZm9yY2UtZnAxNmAqKu+8mnNtNzUg6YGH5YiwIGJmMTYg5p2D6YeN5Lya6YCA5ZueIGZwMzIgbWFudWFsIGNhc3TvvIg4LjEgVEZMT1BT77yJ77yM5by65Yi2IGZwMTYg6LWwIHRlbnNvciBjb3Jl77yINjUgVEZMT1BT77yJ44CC5ZCM5p625p6EIDIwODBUaSDlrp7mtYsgNDYuMDhzIOKGkiAxMy42NnPvvIzmmK/ljZXljaHmnIDlpKfkuIDnrJTmj5DpgJ/jgIIKLSAqKmAtLWxvd3ZyYW1gICsgYGV4cGFuZGFibGVfc2VnbWVudHNgKirvvJrliY3ogIXpgLzmqKHlnovliIblsYLmjInpnIDkuIrljaHvvIzlkI7ogIXmsrvjgIw4IOatpei3keWujOWPquWNoCAzMDBNaUIg5Y205YiG6YWN5LiN5Ye6IDE2OE1pQuOAjeeahOe8k+WtmOeijueJh+OAggotICoq5aSx6LSl5Lya5rGh5p+T5pW05Zy65Lya6K+dKirvvJrkuIDljZXlnKjph4fmoLfmnKvlsL7ngrjmjonlkI7lvJXmk47ku43ljaDnnYDmmL7lrZjvvIzkuIvkuIDljZUgNCDnp5LlsLEgT09N44CC5q+P5Y2V5byA5aS05ZKM5aSx6LSl5ZCO6YO95Li75Yqo5riF55CG5piv5b+F6ZyA55qE44CCCi0gKipLYWdnbGUgcHVzaCDkvJrooqvppb/mrbsqKu+8mmBrYWdnbGUga2VybmVscyBwdXNoYCDlj6rlu7rniYjmnKzkuI3lkK/liqjvvIznirbmgIHplb/mnJ8gYFFVRVVFRCDihpIgQ0FOQ0VMX0FDS05PV0xFREdFRGDvvJvnvZHpobUgUnVuIEFsbCDmiY3mmK/lj6/pnaDlkK/liqjmlrnlvI/jgIIKCi0tLQoKIyMg5LiD44CB5LuT5bqT5YaF5a65CgpgYGAKLgrilJzilIDilIAgUkVBRE1FLm1kICAgICAgICAgICAgICAgICAgICAgICAgIOacrOaWhwrilJzilIDilIAgc25pcHBldHMvCuKUgiAgIOKUnOKUgOKUgCBxZl9lbmdpbmVfdW5sb2FkLnB5ICAgICAgICAgICBRdWFudEZ1bmMg5byV5pOO57qn5pi+5a2Y5Y246L296IqC54K577yI5qC45b+D77yJCuKUgiAgIOKUnOKUgOKUgCBxZl9sYXRlbnRfaW8ucHkgICAgICAgICAgICAgICBIMyBOZXN0ZWRUZW5zb3IgbGF0ZW50IOWtmOWPluiKgueCuQrilIIgICDilJTilIDilIAgZHVhbF9pbnN0YW5jZV9zY2hlZHVsZXIucHkgICAg5oyJ5Y2hIHJlYWR5IOeahOWPjOWunuS+i+iwg+W6pumqqOaetu+8iOWPr+eLrOeri+i/kOihjO+8iQrilJzilIDilIAga3JlYTJfdDJpLmFwaS5qc29uICAgICAgICAgICAgICAgIEtyZWEtMiDmlofnlJ/lm74gd29ya2Zsb3cg56S65L6L77yIaW50NCArIFFGIOWOn+eUnyBMb1JB77yJCuKUlOKUgOKUgCBoM19pMnYuYXBpLmpzb24gICAgICAgICAgICAgICAgICAgTWluaU1heC1IMyDlj4LogIPlm77nlJ/op4bpopEgd29ya2Zsb3cg56S65L6LCmBgYAoKYHNuaXBwZXRzL2Ag6YeM55qE5LiJ5Liq5paH5Lu26YO95pivKirohLHnprvkuJrliqHjgIHlj6/nm7TmjqXnlKgqKueahO+8muS4pOS4qiBDb21meVVJIOiHquWumuS5ieiKgueCueaUvuWIsCBgY3VzdG9tX25vZGVzL2Ag5Y2z5Y+v77yM6LCD5bqm6aqo5p62IGBweXRob24gZHVhbF9pbnN0YW5jZV9zY2hlZHVsZXIucHlgIOiDveeLrOeri+i3kea8lOekuuOAggoKd29ya2Zsb3cg56S65L6L6YeM55qE5qih5Z6L5ZCN5oyJ5a6e6ZmF5LiL6L2955qE5paH5Lu25aGr77yM5pu/5o2i5oiQ5L2g6Ieq5bex5pS+55qE6Lev5b6E5Y2z5Y+v44CCCgotLS0KCiMjIOWFq+OAgeWkjeeOsOimgeeCuQoKMS4gS2FnZ2xlIOW7uiBzY3JpcHQga2VybmVs77yMQWNjZWxlcmF0b3Ig6YCJICoqR1BVIFQ0IHgyKirvvIxJbnRlcm5ldCDmiZPlvIDjgIIKMi4g6KOFIENvbWZ5VUkgKyBgQ29tZnlVSS1RdWFudEZ1bmNgICsgYENvbWZ5VUktR0dVRmDvvIhIMyDmlK/mjIHvvIkrIGBDb21meVVJLU11bHRpR1BVYOOAggozLiDmqKHlnovku44gSHVnZ2luZ0ZhY2Ug55u05ouJ77yIS2FnZ2xl4oaUSEYg5YaF572RIH4xNTBNQi9z77yJ44CCKirkuI3opoHmjIIgRGF0YXNldCoq4oCU4oCU5a6e5rWLIDM1R0IgRGF0YXNldCDmjILovb3opoEgNDAg5YiG6ZKf5Lul5LiK77yM5q+U55u05ouJ5oWi5LiA5Liq5pWw6YeP57qn44CCCjQuIOWQr+WKqOWPguaVsOW4puS4iiBgLS1mb3JjZS1mcDE2IC0tbG93dnJhbSAtLXByZXZpZXctbWV0aG9kIG5vbmUgLS1jYWNoZS1ub25lYO+8jOeOr+Wig+WPmOmHjyBgUFlUT1JDSF9DVURBX0FMTE9DX0NPTkY9ZXhwYW5kYWJsZV9zZWdtZW50czpUcnVlYOOAggo1LiDkuKTkuKogQ29tZnlVSSDov5vnqIvnlKggYENVREFfVklTSUJMRV9ERVZJQ0VTPTAvMWAg6ZqU56a777yM56uv5Y+jIDgxODgvODE4Oe+8jOi+k+WHuuebruW9leWIhuW8gOOAggo2LiDop4bpopHkuKTpmLbmrrXvvJrph4fmoLcgd29ya2Zsb3cg5pyr5bC+55SoIGBRRlNhdmVMYXRlbnRg77yb6Zi25q616L6555WM5o+Q5LqkIGBRRkVuZ2luZVVubG9hZGAg5bCP5Zu+77yb6Kej56CBIHdvcmtmbG93IOeUqCBgUUZMb2FkTGF0ZW50YO+8jOW5tuehruiupCBudmlkaWEtc21pIOaYvuWtmOW3sumZjeS4i+adpeOAggoK5rKh5pyJ6Iqx5ZOo55qEIGJlbmNobWFyayDooajmoLzvvIzkuIrpnaLnmoTmlbDlrZfpg73mmK/ku44ga2VybmVsIOaXpeW/l+mHjOebtOaOpeaKhOeahOOAguiDvei3kei1t+adpeeahOmFjee9ruavlOi3keWIhuabtOmHjeimgeOAggo=
+# 在 Kaggle 免费双 T4 上跑两个 ComfyUI 实例
+
+> 一份工程实践记录：怎么在 2×T4（各 16GB）上同时跑 Krea-2 文生图和 MiniMax-H3 图生视频，以及过程中踩穿的三个真实障碍。不卖课、不吹参数，只记实测数据和可复用的代码。
+
+Kaggle 免费给的 T4 x2 单张 16GB、合计 30GB 内存。这配置看着能跑 12B 级模型，但真上手会发现：**账面够用，物理不够**——QuantFunc 引擎自己管显存，ComfyUI 看不见；模型加载完 VAE 就没地方了。更麻烦的是，两个实例各占一张卡之后，显存释放、任务调度、模型就绪顺序全都要重做。
+
+这篇记录的是怎么一步步拆掉这些问题的。最终状态：
+
+- 两张 T4 各跑一个 ComfyUI，GPU0 出视频、GPU1 出图，**互不阻塞**
+- 视频走「同卡采样 → 引擎级卸载 → 同卡解码」，**5.0–5.5 分钟/条**，比原来的跨卡方案（5.8 分钟）还快，还把 GPU1 空了出来
+- 谁的模型先下完谁先开工，冷启动省 30–60 秒
+
+---
+
+## 一、硬件与约束
+
+| 资源 | 实际值 |
+|---|---|
+| GPU | 2× NVIDIA Tesla T4，各 15360 MiB，**sm75（Turing）** |
+| 内存 | 30 GB |
+| 工作盘 | `/kaggle/working` 20GB，`/kaggle/input` 20GB |
+| 模型体积 | Krea2 int4 8.83GB；H3 DiT int4 12.4GB；H3 编码器 13.3GB；H3 VAE 5.8GB |
+
+两个硬约束决定了后面所有设计：
+
+1. **sm75 没有 FP8 tensor core。** FP8 权重在这张卡上要反量化成 FP16 再算，只省显存不省速度。所以图像档换成 QuantFunc 的 **W4A4 int4 r128**，走原生 int4 计算（官方 4090 实测 denoise 3.13×、端到端 2.6×，画质与 FP8/INT8 ConvRot 持平）。
+2. **单卡 16GB 装不下「DiT + VAE + 激活」。** 视频 DiT 引擎占 ~14GB，VAE 要 5.2GB，同卡原子流程必 OOM。要么跨卡，要么想办法在执行中途把 DiT 的显存彻底还回来。
+
+---
+
+## 二、架构
+
+```
+                 ┌──────────────────────────────────┐
+                 │  单线程 producer（唯一领单者）      │
+                 │  按任务类型分流到两个本地队列        │
+                 │  信号量 = 真正在跑的实例数          │
+                 └───────┬──────────────┬───────────┘
+                         ▼              ▼
+        ┌────────────────────────┐  ┌────────────────────────┐
+        │ GPU0 · ComfyUI:8188    │  │ GPU1 · ComfyUI:8189    │
+        │ MiniMax-H3 r2v         │  │ Krea-2 t2i             │
+        │ CUDA_VISIBLE_DEVICES=0 │  │ CUDA_VISIBLE_DEVICES=1 │
+        │ 采样→卸引擎→同卡解码     │  │ 采样→解码              │
+        └────────────────────────┘  └────────────────────────┘
+```
+
+### 为什么领单必须单线程
+
+两个实例各自去轮询任务接口，结果是**两个 worker 抢同一张单**——只要服务端的过滤有缝，同一单就派两次。改成 producer 单线程领单、按类型投本地队列，抢单在结构上不可能发生。
+
+信号量槽位等于实例数：consumer 跑完才交还，producer 拿到槽位才去领下一单。这样服务端的「处理中」数量永远等于真正在跑的实例数，不会出现「显示生成中但一直不动」。
+
+---
+
+## 三、障碍一：QuantFunc 引擎的显存隐身术
+
+### 现象
+
+QuantFunc 是独立 C++/CUDA 引擎，自己分配显存，**不进 PyTorch 的 `allocated`/`loaded` 账面**。ComfyUI 日志长这样：
+
+```
+loaded completely; 13525.94 MB usable, 0.00 MB loaded, full load: False
+```
+
+账面写 0 MB，物理显存其实已经被引擎吃了 11.88GB 权重 + 约 2.4GB 采样期 workspace。后果是 ComfyUI 以为显存全空，VAE 解码申请 168MB 直接撞墙：
+
+```
+Currently allocated 266 MiB / Requested 168 MiB / Free (according to CUDA) 22.81 MiB / Device limit 14.56 GiB
+```
+
+### 走过的弯路（都是实测）
+
+| 尝试 | 结果 |
+|---|---|
+| ComfyUI `/free {unload_models:true}` | 返回 200，显存 **14241 → 14241 MB，释放 0** |
+| 换 1.04GB lightVAE 原子流程 | 采样 16.6 s/it 史上最快，解码照样 OOM |
+| 只调 `unload_vram()` | 只还「可卸载」部分，权重被 handle 绑着，仍释放 0 |
+
+根因查到 ComfyUI 源码里：执行期 clone 的卸载走 `model.detach(unpatch_all=False)`，而 `QFModelPatcher` 只在 `unpatch_all=True` 时才调引擎卸载——`/free` 根本摸不到真持有显存的 handle。
+
+> 顺带记一句：当时有人据此下结论「同卡彻底不行」。这个判断是错的——它只证伪了两条具体分支（靠 `/free` 卸载、不卸载换小 VAE），真正该验的引擎级卸载当时根本没试。别在证据不足时给整条路判死刑。
+
+### 解法
+
+在 ComfyUI 进程内注入一个极小的节点，直接操作插件的 `_PIPELINE_CACHE`：
+
+```python
+eng.end_session_if_open()
+eng.unload_vram(UINT64_MAX)              # 第一刀：还 workspace
+_retire_handle(key, eng, force_shutdown=True)  # 第二刀：连 handle 一起销毁
+```
+
+完整可复用代码见 [`snippets/qf_engine_unload.py`](snippets/qf_engine_unload.py)。
+
+阶段边界顺序：**采样 → 引擎卸载 → `/free` → nvidia-smi 验收（<8000MB 直接失败）→ 同卡 VAE 解码**。
+
+实测：
+
+```
+resident 11145 MB -> 141 MB, freed 14857 MB
+cuda free 670 MB -> 14710 MB
+nvidia-smi 14241 MB -> 201 MB（释放 14040 MB）
+```
+
+连续两单端到端出片（330s / 300s）。第二单成功说明引擎销毁后能冷重建，**一单失败污染下一单**的老问题也一起解决（此前引擎占着 11.88GB 不放，下一单 4 秒就 `VRAM grow failed`）。
+
+这一步是整个方案的命门：它把同卡从 OOM 死路变成 5.0–5.5 分钟/条，比跨卡还快，且不再占着 GPU1。
+
+### 两个实现细节，踩过坑
+
+1. **找插件模块不能用 `hasattr`。** 有模块实现了 `__getattr__` 会动态返回 torch `_OpNamespace`，拿到的假 `_PIPELINE_CACHE` 没有 `.items()`，节点直接抛异常。必须同时校验「缓存是真 dict」且「qfmp 真有 QFModelPatcher」。
+2. **诊断日志必须实时转发到主日志。** 节点里的 resident/freed 数不转出来，失败时只能看到「释放 0 MB」，等于盲测。
+
+---
+
+## 四、障碍二：按卡独立启动的流水线
+
+冷启动账单里，两套模型下载占 200+ 秒。原实现是「两套都下完 → 一起启动」，先就绪的卡白等几十秒，而且一张卡下载失败会拖死另一张。
+
+改成**分工在下载前定死、每个 slot 独立跑完整流水线**：
+
+```
+prepare(kind) → start_comfy(port, gpu, outdir) → 置 READY → refresh_caps()
+  → release 本 kind 信号量 → consumer_loop
+```
+
+可独立运行的骨架见 [`snippets/dual_instance_scheduler.py`](snippets/dual_instance_scheduler.py)。
+
+三个必须同时改对的点：
+
+1. **能力集原地修改，不能整体替换 set 对象。** producer 线程拿的是同一个 set 的引用，整体替换后它永远看不到新能力。这是最隐蔽的一个坑。
+2. **能力集为空时 producer 不能请求服务端。** 空的 `caps` 参数常被当成「不限预设」，会把没装模型的任务派过来。
+3. **信号量按任务类型分开，下载阶段豁免 idle 看门狗。** 否则第一个卡还在下模型时 producer 就按「长时间没活」收工跑了。
+
+进程隔离用 `CUDA_VISIBLE_DEVICES` 而不是 `--cuda-device`：后者把进程限定单卡，`torch.cuda.device_count()` 只剩 1。两个实例各自绑定一张卡、独立端口、独立输出目录。
+
+实测（脚本启动后计时）：
+
+```
+[227.3s] [image] 模型就绪 → GPU1 启动（不等另一张卡）
+[260.9s] [video] 模型就绪 → GPU0 启动
+[323.4s] 能力集 10 个预设 → [video/GPU0] 上岗
+[323.9s] 能力集 11 个预设（+krea2）→ [image/GPU1] 上岗
+[326.8s] 领到图单 → image 队列
+[327.3s] 领到视频单 → video 队列
+```
+
+---
+
+## 五、障碍三：Krea-2 int4 的两个 PDIV 坑
+
+图像档换 QuantFunc W4A4 int4 后连炸两次，错误码都是 `QF:KR_RS_PDIV`，但根因完全不同。
+
+**第一层——采样器。** 沿用老 FP8 模板的 `euler + beta`，而 QuantFunc 官方 Krea2 示例写死 `res_multistep / simple / CFG 1 / 8 步`。改完采样器，错误依旧。
+
+**第二层——分辨率。** 新日志堆栈落在 `_sampling_geometry`，指向 C++ 引擎的几何检查。图单 752×1336，latent 下采样 8 倍是 **94×167**——167 是奇数。Krea2 的 DiT patchify 要求 latent 宽高都是偶数（Go 实现 `golem/krea2` 文档原话：latent of 16×h×w, h and w even；官方 `inference.py` 也写 padded up to a multiple of 16）。
+
+所以像素宽高必须是 **16 的倍数**，只对齐 8 会产出奇数 latent：
+
+```python
+# 错：752×1336 → latent 94×167（奇数）→ QF:KR_RS_PDIV
+# 对：752×1328 → latent 94×166（全偶数），面积仍 0.999MP
+step = 16
+w = max(256, round(sqrt(px * r) / step) * step)
+h = max(256, round(sqrt(px / r) / step) * step)
+```
+
+另外 QF int4 权重不能被普通 `LoraLoaderModelOnly` patch，必须走 `QuantFuncNativeLoRA` 的 in-place hot-swap；不兼容的 LoRA（kohya/LyCORIS/DoRA）读 safetensors 头探测后直接摘掉，别让它拖垮整单。
+
+---
+
+## 六、其它实测结论
+
+- **H3 的 NestedTensor**：上游 `SaveLatent` 调 `.contiguous()` 会炸。给 SaveLatent 打字符串补丁不可靠（源码锚点会漂移），改成自定义节点直接 `torch.save` 原始 sampler 输出。见 [`snippets/qf_latent_io.py`](snippets/qf_latent_io.py)。文件名后缀要去重，否则写成 `.latent.latent`。
+- **`--force-fp16`**：sm75 遇到 bf16 权重会退回 fp32 manual cast（8.1 TFLOPS），强制 fp16 走 tensor core（65 TFLOPS）。同架构 2080Ti 实测 46.08s → 13.66s，是单卡最大一笔提速。
+- **`--lowvram` + `expandable_segments`**：前者逼模型分层按需上卡，后者治「8 步跑完只占 300MiB 却分配不出 168MiB」的缓存碎片。
+- **失败会污染整场会话**：一单在采样末尾炸掉后引擎仍占着显存，下一单 4 秒就 OOM。每单开头和失败后都主动清理是必需的。
+- **Kaggle push 会被饿死**：`kaggle kernels push` 只建版本不启动，状态长期 `QUEUED → CANCEL_ACKNOWLEDGED`；网页 Run All 才是可靠启动方式。
+
+---
+
+## 七、仓库内容
+
+```
+.
+├── README.md                         本文
+├── snippets/
+│   ├── qf_engine_unload.py           QuantFunc 引擎级显存卸载节点（核心）
+│   ├── qf_latent_io.py               H3 NestedTensor latent 存取节点
+│   └── dual_instance_scheduler.py    按卡 ready 的双实例调度骨架（可独立运行）
+├── krea2_t2i.api.json                Krea-2 文生图 workflow 示例（int4 + QF 原生 LoRA）
+└── h3_i2v.api.json                   MiniMax-H3 参考图生视频 workflow 示例
+```
+
+`snippets/` 里的三个文件都是**脱离业务、可直接用**的：两个 ComfyUI 自定义节点放到 `custom_nodes/` 即可，调度骨架 `python dual_instance_scheduler.py` 能独立跑演示。
+
+workflow 示例里的模型名按实际下载的文件填，替换成你自己放的路径即可。
+
+---
+
+## 八、复现要点
+
+1. Kaggle 建 script kernel，Accelerator 选 **GPU T4 x2**，Internet 打开。
+2. 装 ComfyUI + `ComfyUI-QuantFunc` + `ComfyUI-GGUF`（H3 支持）+ `ComfyUI-MultiGPU`。
+3. 模型从 HuggingFace 直拉（Kaggle↔HF 内网 ~150MB/s）。**不要挂 Dataset**——实测 35GB Dataset 挂载要 40 分钟以上，比直拉慢一个数量级。
+4. 启动参数带上 `--force-fp16 --lowvram --preview-method none --cache-none`，环境变量 `PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True`。
+5. 两个 ComfyUI 进程用 `CUDA_VISIBLE_DEVICES=0/1` 隔离，端口 8188/8189，输出目录分开。
+6. 视频两阶段：采样 workflow 末尾用 `QFSaveLatent`；阶段边界提交 `QFEngineUnload` 小图；解码 workflow 用 `QFLoadLatent`，并确认 nvidia-smi 显存已降下来。
+
+没有花哨的 benchmark 表格，上面的数字都是从 kernel 日志里直接抄的。能跑起来的配置比跑分更重要。
