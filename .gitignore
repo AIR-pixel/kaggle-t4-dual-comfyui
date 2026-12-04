@@ -1,0 +1,35 @@
+# 凭据（本机专有，绝不进仓库）
+# 4 条凭据：IB_BASE / PC_TOKEN / UI_KEY / QF_API_KEY
+bridge.json
+# wake-kaggle.js / test-submit*.js 读取
+bridge.env
+# Kaggle 双账号 token（KAGGLE_API_TOKEN2 等）
+local.env
+# 视频测试用的参考图
+r2v-frame.png
+*.pem
+*.key
+kaggle.json
+access_token
+
+# 历史版本 / 备份（可能含旧内嵌凭据）
+main-v*.py
+main.py.bak*
+*.orig
+*.rej
+
+# Python / Node 缓存
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+node_modules/
+
+# 运行产物
+output*/
+h3lat_*.latent
+comfy*.log
+*.log
+
+# Kaggle 打包用的历史脚本（已改用 HF 直拉，留着只会误导）
+pack/

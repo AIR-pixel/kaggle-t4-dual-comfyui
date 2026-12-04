@@ -1,0 +1,100 @@
+{
+  "1": {
+    "class_type": "UNETLoader",
+    "inputs": {
+      "unet_name": "BSSDesirexKrea2_amateurSoft.safetensors",
+      "weight_dtype": "default"
+    },
+    "_meta": { "title": "UNET · Krea2 amateurSoft" }
+  },
+  "142": {
+    "class_type": "LoraLoaderModelOnly",
+    "inputs": {
+      "model": ["1", 0],
+      "lora_name": "Krea2_DreamCos_Realism-MJ.safetensors",
+      "strength_model": 0.76
+    },
+    "_meta": { "title": "LoRA 1 · DreamCos Realism 0.76" }
+  },
+  "143": {
+    "class_type": "LoraLoaderModelOnly",
+    "inputs": {
+      "model": ["142", 0],
+      "lora_name": "Krea_2_in_real_krea2_3320272_epoch_20.safetensors",
+      "strength_model": 0.89
+    },
+    "_meta": { "title": "LoRA 2 · in_real 0.89" }
+  },
+  "13": {
+    "class_type": "CLIPLoader",
+    "inputs": {
+      "clip_name": "qwen3-vl-4b-heretic_fp8_e4m3fn.safetensors",
+      "type": "krea2",
+      "device": "default"
+    },
+    "_meta": { "title": "文本编码器 · qwen3-vl-4b-heretic" }
+  },
+  "6": {
+    "class_type": "CLIPTextEncode",
+    "inputs": {
+      "clip": ["13", 0],
+      "text": ""
+    },
+    "_meta": { "title": "正面提示词（由网页注入）" }
+  },
+  "8": {
+    "class_type": "ConditioningZeroOut",
+    "inputs": {
+      "conditioning": ["6", 0]
+    },
+    "_meta": { "title": "负面 = 清零（工作流原样）" }
+  },
+  "32": {
+    "class_type": "EmptyLatentImage",
+    "inputs": {
+      "width": 1368,
+      "height": 1824,
+      "batch_size": 1
+    },
+    "_meta": { "title": "画布尺寸（由网页注入）" }
+  },
+  "2": {
+    "class_type": "KSampler",
+    "inputs": {
+      "model": ["143", 0],
+      "positive": ["6", 0],
+      "negative": ["8", 0],
+      "latent_image": ["32", 0],
+      "seed": 0,
+      "steps": 8,
+      "cfg": 1,
+      "sampler_name": "euler",
+      "scheduler": "beta",
+      "denoise": 1
+    },
+    "_meta": { "title": "采样 · 8 步 euler/beta（工作流原样）" }
+  },
+  "4": {
+    "class_type": "VAELoader",
+    "inputs": {
+      "vae_name": "Krea2-HD-vae.safetensors"
+    },
+    "_meta": { "title": "VAE" }
+  },
+  "3": {
+    "class_type": "VAEDecode",
+    "inputs": {
+      "samples": ["2", 0],
+      "vae": ["4", 0]
+    },
+    "_meta": { "title": "解码" }
+  },
+  "33": {
+    "class_type": "SaveImage",
+    "inputs": {
+      "images": ["3", 0],
+      "filename_prefix": "krea2-classic/web"
+    },
+    "_meta": { "title": "保存" }
+  }
+}
