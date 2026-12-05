@@ -325,3 +325,51 @@ chat 模式最初给标题加了 `-chat` 后缀，结果两个账号的 kernel �
 2. **原样回传标题，绝不再改**；
 3. 渲染和聊天共用同一个 kernel，靠推哪个文件区分（`main.py` / `chat_main.py`）；
 4. 槽位扫描从最近 3 个版本放宽到 6 个，避免漏掉还在跑的旧会话而误判「有空位」。
+
+
+---
+
+## 2026-12-06 更新：Kaggle API 行为变了，推完不再自动起会话
+
+### 现象
+
+两个账号各推一版（`SaveKernel` 返回 200 + versionNumber），随后
+`GetKernelSessionStatus` 一直回 `{}` —— 版本存下来了，**会话压根没建**。
+连一个 `enableGpu: false` 的 CPU 探测 kernel 也是一样，所以不是 GPU 配额问题。
+
+### 真正的原因和解法
+
+`SaveKernel` 现在只存版本，要跑必须再调一次：
+
+```
+POST https://api.kaggle.com/v1/kernels.KernelsApiService/CreateKernelSession
+{ "slug": "user/kernel-slug", "versionLabel": "v125" }
+→ 200 { "name": "operations/create-kernel-session/378693612",
+        "metadata": { "kernelSessionId": 378693612 } }
+```
+
+### 判断「这一版起没起会话」不能只信状态接口
+
+`GetKernelSessionStatus` 对 `CreateKernelSession` 建的会话**也回 `{}`**，不可信。
+可靠的信号是 kernel 列表里的 `lastRunTime` —— 会话一建出来它就变：
+
+```
+GET https://www.kaggle.com/api/v1/kernels/list?user=<user>&pageSize=100
+```
+
+所以 `pushOne` 的顺序是：`SaveKernel` → 查状态接口 → 状态是 NONE 就等 3 秒再比
+`lastRunTime` → 确实没变才 `CreateKernelSession`。这样万一哪天 `SaveKernel`
+又开始自己起会话，也不会把单账号的 2 个槽位顶满。
+
+本地用假 Kaggle（`global.fetch` 打桩）跑过 6 组场景共 20 项断言，全绿：
+SaveKernel 不起会话 → 恰好申请 1 次；SaveKernel 已起会话（状态可见 / 只有 lastRun 可见）
+→ 0 次；账号下找不到 kernel → 绝不推；返回值里不含 token；chat 模式不被渲染心跳拦住。
+
+### 顺带修掉的三个问题
+
+1. **token 泄漏**：`wake()` 的返回值里 `accounts[].acct` 带着 Kaggle token，而它会随
+   `/api/chat/say` 直接发给浏览器（实测抓到了）。现在只回脱敏后的字段。
+2. **改标题 = 换 slug**（见上一节）：现在原样回传标题，并在 `GetKernel` 404 时按
+   basename 前缀把改名后的 ref 找回来；账号下真的找不到就**不推**，避免误建新 kernel。
+3. **长轮询上限 8 秒**：公网网关在 ~20 秒处直接 502（`wait=20` 拿到
+   "The sandbox service disconnected or is unavailable."），页面和 worker 都降到 8 秒。

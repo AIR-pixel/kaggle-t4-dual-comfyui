@@ -518,7 +518,8 @@ def main():
         # 有就换档重起（权重要重新下，慢，但不会让用户的话一直挂着）。
         turn = None
         try:
-            r = ib('GET', '/agent/chat/next?wait=12&caps=%s' % pid, timeout=40)
+            # wait 上限 8 秒：公网网关 ~20 秒处会 502
+            r = ib('GET', '/agent/chat/next?wait=8&caps=%s' % pid, timeout=30)
             if r and r.get('turn'):
                 turn = r['turn']
         except Exception as e:
@@ -527,7 +528,7 @@ def main():
             continue
         if not turn:
             try:
-                r = ib('GET', '/agent/chat/next?wait=8', timeout=40)
+                r = ib('GET', '/agent/chat/next?wait=6', timeout=30)
                 if r and r.get('turn'):
                     turn = r['turn']
             except Exception as e:
