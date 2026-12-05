@@ -271,3 +271,57 @@ worker 起来后拿令牌 `POST /agent/bootstrap` 换回四个真值。
 而 `done` 是已结束的一种 —— 一口气提交 200 单就会把真正出了片的记录连目录一起删掉
 （作品本身在 gallery 里还在，但「刚完成」面板里的条目没了）。已改成两档：先丢
 `failed`/`cancelled`/`expired`，只有垃圾丢光还不够时才动 `done`。
+
+
+---
+
+## 2026-12-05 更新（续）：Qwen4-35B 聊天 worker
+
+### 模型与硬件账
+
+- 模型：`AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF`（架构 `qwen4exp`，基于
+  `Qwen/Qwen4-35B-A3B`，MoE 35B / 激活 3B，Apache 2.0）
+- 2×T4 = 32GB（SM75：无 BF16、无 FP8），**只有 2~3 bit 档装得下**（模型卡十进制 GB）：
+  IQ2_XXS 23.1 / IQ2_XS 24.2 / IQ3_S 31.1；IQ4_XS 35.4 起全部超
+- KV cache 不是瓶颈：40 层里 3:1 是 Gated DeltaNet 线性注意力，状态恒定不随上下文涨；
+  真正随上下文增长的只有约 10 层稀疏注意力（~40KB/token）→ 128K 也就 5GB
+
+### 分层而不是张量并行
+
+`--split-mode layer --tensor-split 1,1`：40 层按显存均摊到两张卡。
+
+不用 tensor parallel 的原因：T4 之间没有 NVLink（走 PCIe），而 MoE 的 256 个专家
+每层都要 all-reduce，通信开销会吃掉大半收益；layer split 只在层边界传一次激活。
+
+llama.cpp 用官方预编译 `b13016`（CUDA 12.8），该版本的 `llama-arch.h` 里已经有
+`LLM_ARCH_QWEN4EXP`。
+
+### 三个预设
+
+| 预设 | 量化 | 上下文 | 权重 | 说明 |
+|---|---|---|---|---|
+| 均衡 | IQ2_XS | 32K | 24.2GB | 质量和速度平衡，日常首选 |
+| 长文 | IQ2_XXS | 128K | 23.1GB | 权重最省，适合贴长文档 |
+| 质量 | IQ3_S | 16K | 31.1GB | 画质最好但显存最紧，起不来会自动降档 |
+
+降档链：ctx → ctx/2 → min(8192, ctx) → 换更小的量化档位。llama-server 日志里出现
+`unknown architecture` 这类硬错就直接收工，不在降档链上白耗时间。
+
+### 进度回传
+
+站点看不到 Kaggle 的日志（私有 kernel 的 output 接口 404），所以 worker 每一步都
+`POST /agent/chat/progress` 报回去：下载 llama.cpp / 权重百分比、加载结果、失败原因
+和 llama-server 日志尾巴。网页侧边栏直接显示「云端启动中：下载权重 43%」。
+
+### 踩到的坑：改 kernel 标题 = 换 slug
+
+chat 模式最初给标题加了 `-chat` 后缀，结果两个账号的 kernel 都被 Kaggle 改名成
+`…-b-chat`：配置里的旧 slug 全部 404（渲染链路跟着一起哑掉），而且那两次 push
+只存了版本、**压根没起会话**。
+
+现在 `wake-cloud.js`：
+
+1. 先解析真实 ref —— `GetKernel` 404 就按 basename 前缀在账号自己的 kernel 列表里找回来；
+2. **原样回传标题，绝不再改**；
+3. 渲染和聊天共用同一个 kernel，靠推哪个文件区分（`main.py` / `chat_main.py`）；
+4. 槽位扫描从最近 3 个版本放宽到 6 个，避免漏掉还在跑的旧会话而误判「有空位」。
