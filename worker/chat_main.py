@@ -49,29 +49,47 @@ _BOOT = {}
 
 
 def _bootstrap():
-    """一次性引导：站点推代码时在文件头塞了 IB_BOOTSTRAP_URL / IB_BOOTSTRAP_TOKEN。"""
+    """一次性引导：站点推代码时在文件头塞了 IB_BOOTSTRAP_URL / IB_BOOTSTRAP_TOKEN。
+
+    站点可能正在重启 / 冷却（免费档会睡），所以这里最多重试 20 分钟；
+    被 401/403 明确拒绝就不再试（令牌只有一次机会，猜也没用）。
+    """
     if _BOOT:
         return _BOOT
     url = (os.environ.get('IB_BOOTSTRAP_URL') or '').strip()
     tok = (os.environ.get('IB_BOOTSTRAP_TOKEN') or '').strip()
     if not url or not tok:
         return _BOOT
-    try:
-        req = urllib.request.Request(
-            url, data=b'{}', method='POST',
-            headers={'Content-Type': 'application/json',
-                     'x-bootstrap-token': tok,
-                     'User-Agent': 'instabox-chat-worker/1.0'})
-        with urllib.request.urlopen(req, timeout=30) as r:
-            j = json.loads(r.read().decode('utf-8'))
-        if isinstance(j, dict):
-            for k in ('IB_BASE', 'PC_TOKEN', 'UI_KEY', 'QF_API_KEY'):
-                v = j.get(k)
-                if v:
-                    _BOOT[k] = str(v).strip()
-        mark('引导成功，拿到：%s' % (','.join(sorted(_BOOT)) or '（空）'))
-    except Exception as e:
-        mark('引导失败：%s' % e)
+    last = ''
+    for i in range(40):
+        try:
+            req = urllib.request.Request(
+                url, data=b'{}', method='POST',
+                headers={'Content-Type': 'application/json',
+                         'x-bootstrap-token': tok,
+                         'User-Agent': 'instabox-chat-worker/1.0'})
+            with urllib.request.urlopen(req, timeout=30) as r:
+                j = json.loads(r.read().decode('utf-8'))
+            if isinstance(j, dict):
+                for k in ('IB_BASE', 'PC_TOKEN', 'UI_KEY', 'QF_API_KEY'):
+                    v = j.get(k)
+                    if v:
+                        _BOOT[k] = str(v).strip()
+            if _BOOT.get('IB_BASE') and _BOOT.get('PC_TOKEN'):
+                mark('引导成功（第 %d 次），拿到：%s' % (i + 1, ','.join(sorted(_BOOT))))
+                return _BOOT
+            last = '响应里没有 IB_BASE/PC_TOKEN'
+        except urllib.error.HTTPError as e:
+            last = 'HTTP %s' % e.code
+            if e.code in (401, 403):
+                mark('引导被拒（%s），不再重试' % e.code)
+                break
+        except Exception as e:
+            last = str(e)
+        if i == 0 or i % 4 == 0:
+            mark('引导失败（第 %d 次）：%s；30 秒后重试' % (i + 1, last))
+        time.sleep(30)
+    mark('引导最终失败：%s' % last)
     return _BOOT
 
 
