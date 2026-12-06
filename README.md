@@ -373,3 +373,33 @@ SaveKernel 不起会话 → 恰好申请 1 次；SaveKernel 已起会话（状�
    basename 前缀把改名后的 ref 找回来；账号下真的找不到就**不推**，避免误建新 kernel。
 3. **长轮询上限 8 秒**：公网网关在 ~20 秒处直接 502（`wait=20` 拿到
    "The sandbox service disconnected or is unavailable."），页面和 worker 都降到 8 秒。
+
+
+---
+
+## 2026-12-06 更正：自动申请会话默认关闭（`WAKE_CREATE_SESSION`）
+
+上一节说「pushOne 会显式 CreateKernelSession」—— 实测下来这件事**必须默认关掉**。
+
+换了新 API key 之后（老 key 读不到会话状态，一直回 `{}`，站点因此以为没有会话、反复推，
+把队列堆到 4+2 个），实测结果：
+
+| 场景 | 结果 |
+|---|---|
+| 老 key 读会话状态 | 永远 `{}`（等于看不见），但会话其实存在 |
+| 新 key 读会话状态 | 正常返回（`CANCEL_ACKNOWLEDGED` / `COMPLETE` / `ERROR`） |
+| API 建的会话（有历史会话的 kernel） | 约 20 秒后 `CANCEL_ACKNOWLEDGED` |
+| API 建的会话（干净的 kernel） | 状态一直是 `NONE`，从不启动 |
+| 网页手动起的会话 | 正常跑完（`COMPLETE`） |
+
+而且残留会话会让手动 Run 直接报
+`409 There is a session already running with the provided kernel` —— 自动申请反而挡住人。
+
+所以：
+
+- 默认只存版本，`sessionNote` 直接告诉用户「需要去 Kaggle 点一次 Run」；
+- 想恢复自动申请，在 `.env` 里加 `WAKE_CREATE_SESSION=1`（等 token 拿到会话权限再开）；
+- 判断「这一版有没有会话」依旧用「状态接口 + kernel 列表 `lastRunTime`」双重确认。
+
+本地模拟 7 组场景 23 项断言全绿（含默认关闭、开关打开、SaveKernel 自己起会话的两种形态、
+找不到 kernel 绝不推、返回值不含 token、chat 模式不被渲染心跳拦住）。
